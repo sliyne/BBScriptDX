@@ -2,7 +2,7 @@
   "name": "bbscript-extension",
   "displayName": "BBScriptDX",
   "description": "BBScript language support, asset conversion workflows, and a visual COL hitbox editor.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "sliyne",
   "license": "MIT",
   "repository": {
@@ -468,7 +468,7 @@
     }
   },
   "scripts": {
-    "package": "vsce package -o BBScriptDX-0.2.0.vsix"
+    "package": "vsce package -o BBScriptDX-0.2.1.vsix"
   },
   "devDependencies": {
     "@vscode/vsce": "^4.0.0"

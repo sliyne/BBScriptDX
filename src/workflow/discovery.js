@@ -31,15 +31,17 @@ function walkFiles(dir) {
  * Classifies supported .uasset filenames.
  *
  * Supported:
- * - BBS_SOL.uasset       -> SOL.bbs
- * - BBS_SOLEF.uasset     -> SOLEF.bbs
- * - COL_SOL.uasset       -> COL_SOL.json (visible) + COL_SOL.pac (raw)
+ * - BBS_SOL.uasset           -> SOL.bbs
+ * - BBS_SOL_STYLISH.uasset   -> SOL_STYLISH.bbs
+ * - BBS_SOLEF.uasset         -> SOLEF.bbs
+ * - BBS_SOLEF_STYLISH.uasset -> SOLEF_STYLISH.bbs
+ * - COL_SOL.uasset           -> COL_SOL.json (visible) + COL_SOL.pac (raw)
  */
 function classifyAsset(fileName) {
   let match;
 
-  // BBS_SOLEF.uasset or BBS_SOLEF_301.uasset
-  match = fileName.match(/^BBS_([A-Z0-9]+EF(?:_\d+)?)\.uasset$/i);
+  // BBS_SOLEF.uasset, BBS_SOLEF_STYLISH.uasset, BBS_SOLEF_301.uasset, etc.
+  match = fileName.match(/^BBS_([A-Z0-9]+(?:EF(?:_STYLISH)?|_STYLISH_EF)(?:_\d+)?)\.uasset$/i);
   if (match) {
     const sourceBaseName = fileName.replace(/\.uasset$/i, "");
     return {
@@ -51,8 +53,8 @@ function classifyAsset(fileName) {
     };
   }
 
-  // BBS_SOL.uasset or BBS_SOL_301.uasset
-  match = fileName.match(/^BBS_([A-Z0-9]+(?:_\d+)?)\.uasset$/i);
+  // BBS_SOL.uasset, BBS_SOL_STYLISH.uasset, BBS_SOL_301.uasset, etc.
+  match = fileName.match(/^BBS_([A-Z0-9]+(?:_STYLISH)?(?:_\d+)?)\.uasset$/i);
   if (match) {
     const sourceBaseName = fileName.replace(/\.uasset$/i, "");
     return {

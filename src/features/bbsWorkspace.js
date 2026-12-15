@@ -3,15 +3,14 @@ const path = require("path");
 const vscode = require("vscode");
 const { getProjectFolder } = require("../workflow/settings");
 const { getBbsRoot } = require("../workflow/paths");
-const { parseScriptStructure, isEfFilePath } = require("./bbsAnalysis");
+const { parseScriptStructure, isEfFilePath, getCharacterCodeFromPath } = require("./bbsAnalysis");
 
 const colCache = new Map();
 const bbsStructureCache = new Map();
 
 function getBbsCharacterCode(document) {
   if (!document || document.uri.scheme !== "file") return "";
-  const baseName = path.basename(document.uri.fsPath, path.extname(document.uri.fsPath));
-  return baseName.replace(/EF(?:_\d+)?$/i, "").replace(/_\d+$/, "");
+  return getCharacterCodeFromPath(document.uri.fsPath);
 }
 
 function findBbsFilesRoot(filePath) {
@@ -65,12 +64,20 @@ function resolveBbsCompanionFile(document, targetName, projectRoot = "") {
   return "";
 }
 
+function getBbsVariantSuffix(document) {
+  const baseName = path.basename(document.uri.fsPath, path.extname(document.uri.fsPath));
+  const stylishSuffix = /_STYLISH(?:_EF|_\d+)?$/i.test(baseName) || /EF_STYLISH/i.test(baseName)
+    ? "_STYLISH"
+    : "";
+  const numMatch = baseName.match(/(_\d+)$/);
+  return `${stylishSuffix}${numMatch ? numMatch[1] : ""}`;
+}
+
 function getEfFileCandidates(document) {
   if (!document || document.uri.scheme !== "file") return [];
-  const baseName = path.basename(document.uri.fsPath, path.extname(document.uri.fsPath));
-  const suffixMatch = baseName.match(/^([A-Za-z0-9]+?)(?:EF)?(_\d+)?$/i);
-  if (!suffixMatch) return [`${getBbsCharacterCode(document)}EF.bbs`];
-  const [, charCode, variantSuffix = ""] = suffixMatch;
+  const charCode = getBbsCharacterCode(document);
+  if (!charCode) return [];
+  const variantSuffix = getBbsVariantSuffix(document);
   const candidates = [`${charCode}EF${variantSuffix}.bbs`];
   if (variantSuffix) candidates.push(`${charCode}EF.bbs`);
   return candidates;
@@ -78,10 +85,10 @@ function getEfFileCandidates(document) {
 
 function getMainFileCandidates(document) {
   if (!document || document.uri.scheme !== "file") return [];
-  const baseName = path.basename(document.uri.fsPath, path.extname(document.uri.fsPath));
-  const suffixMatch = baseName.match(/^([A-Za-z0-9]+?)EF(_\d+)?$/i);
-  if (!suffixMatch) return [];
-  const [, charCode, variantSuffix = ""] = suffixMatch;
+  if (!isEfFilePath(document.uri.fsPath)) return [];
+  const charCode = getBbsCharacterCode(document);
+  if (!charCode) return [];
+  const variantSuffix = getBbsVariantSuffix(document);
   const candidates = [`${charCode}${variantSuffix}.bbs`];
   if (variantSuffix) candidates.push(`${charCode}.bbs`);
   return candidates;

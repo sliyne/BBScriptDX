@@ -132,25 +132,30 @@ const ANGLE_COMMAND_PATTERNS = [
   /^atkAngle$/i
 ];
 
-/** Return true if filename indicates an effect/common-effect BBScript file (e.g. KAOEF.bbs, CMNEF.bbs). */
+/** Return true if filename indicates an effect/common-effect BBScript file (e.g. KAOEF.bbs, KAOEF_STYLISH.bbs, CMNEF.bbs). */
 function isEfFilePath(filePath) {
   if (!filePath) return false;
   const base = path.basename(filePath, path.extname(filePath));
-  return /EF(?:_\d+)?$/i.test(base);
+  return /(?:EF(?:_STYLISH)?|_STYLISH_EF)(?:_\d+)?$/i.test(base);
 }
 
 /** Return true if filename indicates CMNEF.bbs. */
 function isCmnEfFilePath(filePath) {
   if (!filePath) return false;
   const base = path.basename(filePath, path.extname(filePath));
-  return /^CMNEF(?:_\d+)?$/i.test(base);
+  return /^CMN(?:EF(?:_STYLISH)?|_STYLISH_EF)(?:_\d+)?$/i.test(base);
 }
 
-/** Extract character code prefix from a .bbs path (e.g. KAO from KAO.bbs or KAOEF.bbs). */
+/** Extract character code prefix from a .bbs path (e.g. KAO from KAO.bbs, KAOEF.bbs, or KAO_STYLISH.bbs). */
 function getCharacterCodeFromPath(filePath) {
   if (!filePath) return "";
   const base = path.basename(filePath, path.extname(filePath));
-  return base.replace(/EF(?:_\d+)?$/i, "").replace(/_\d+$/, "");
+  return base
+    .replace(/_\d+$/, "")
+    .replace(/_STYLISH$/i, "")
+    .replace(/EF$/i, "")
+    .replace(/_STYLISH$/i, "")
+    .replace(/_\d+$/, "");
 }
 
 /**

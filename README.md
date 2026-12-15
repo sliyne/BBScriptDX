@@ -14,6 +14,10 @@ This project was largely made with AI. My personal view with AI is that it is ac
 Special thanks to Super Continent, Ghost1512201, Rare_Ani, Pangaea, Ryn, and Kaihelios for making open source projects that made this possible.
 Another special thanks to the Guilty Gear Strive script modding community
 
+## What's New in 0.2.1
+
+- **Stylish BBScript Asset Support**: Added asset discovery, extract/rebuild mapping, Outline filtering, COL matching, and companion resolution for `BBS_XXX_STYLISH.uasset` → `XXX_STYLISH.bbs` and `BBS_XXXEF_STYLISH.uasset` → `XXXEF_STYLISH.bbs` (including numbered variants).
+
 ## What's New in 0.2.0
 
 - **Universal theme & standalone `.bbs` support**: BBScript color customizations now apply globally across VS Code (no per-project setup required to get highlighting, autocomplete, hover docs, or diagnostics in any `.bbs` file).
