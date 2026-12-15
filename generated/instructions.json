@@ -7173,6 +7173,38 @@
     ],
     "desc": "Sets the vertical range for cautious guarding. Unit is dots, default is 190."
   },
+  "775": {
+    "name": "Unknown775",
+    "args": [
+      {
+        "type": "Number",
+        "label": "param0",
+        "desc": "Integer value for `param0`."
+      },
+      {
+        "type": "Number",
+        "label": "param1",
+        "desc": "Integer value for `param1`."
+      }
+    ],
+    "desc": "Undocumented BBScript instruction (opcode 775)."
+  },
+  "776": {
+    "name": "Unknown776",
+    "args": [
+      {
+        "type": "Number",
+        "label": "param0",
+        "desc": "Integer value for `param0`."
+      },
+      {
+        "type": "Number",
+        "label": "param1",
+        "desc": "Integer value for `param1`."
+      }
+    ],
+    "desc": "Undocumented BBScript instruction (opcode 776)."
+  },
   "778": {
     "name": "hitGravity",
     "args": [
@@ -8584,6 +8616,39 @@
     ],
     "desc": "Sets the Red Roman Cancel slowdown/window duration on counter hit."
   },
+  "970": {
+    "name": "Unknown970",
+    "args": [
+      {
+        "type": "Number",
+        "label": "value",
+        "desc": "Integer value for `value`."
+      }
+    ],
+    "desc": "Undocumented BBScript instruction (opcode 970)."
+  },
+  "971": {
+    "name": "Unknown971",
+    "args": [
+      {
+        "type": "Number",
+        "label": "value",
+        "desc": "Integer value for `value`."
+      }
+    ],
+    "desc": "Undocumented BBScript instruction (opcode 971)."
+  },
+  "972": {
+    "name": "Unknown972",
+    "args": [
+      {
+        "type": "Number",
+        "label": "value",
+        "desc": "Integer value for `value`."
+      }
+    ],
+    "desc": "Undocumented BBScript instruction (opcode 972)."
+  },
   "995": {
     "name": "hitStop",
     "args": [
@@ -8697,6 +8762,17 @@
       }
     ],
     "desc": "Damage blow-away correction X: Sets multiplier."
+  },
+  "1006": {
+    "name": "Unknown1006",
+    "args": [
+      {
+        "type": "Number",
+        "label": "value",
+        "desc": "Integer value for `value`."
+      }
+    ],
+    "desc": "Undocumented BBScript instruction (opcode 1006)."
   },
   "1007": {
     "name": "forceNextComboScale",
@@ -13370,6 +13446,17 @@
     ],
     "desc": "Enables or disables all (`1` = enable, `0` = disable)."
   },
+  "1372": {
+    "name": "Unknown1372",
+    "args": [
+      {
+        "type": "Number",
+        "label": "enabled",
+        "desc": "Boolean toggle (`0` = off, `1` = on)."
+      }
+    ],
+    "desc": "Stylish normal-throw toggle flag (sets an internal flag on grounded normal throws and clears it after active throw frames)."
+  },
   "1376": {
     "name": "forceBloomMaskOn",
     "args": [
@@ -13879,6 +13966,22 @@
       }
     ],
     "desc": "Stylish: Allows cancel at the start of stylish awakening special moves. Please put in normal special moves."
+  },
+  "1451": {
+    "name": "Unknown1451",
+    "args": [
+      {
+        "type": "Number",
+        "label": "commandSlot",
+        "desc": "Stylish directional input slot (`1` = 5SP/Neutral, `2` = 6SP/Forward, `3` = 4SP/Back, `4` = 2SP/Down)."
+      },
+      {
+        "type": "Number",
+        "label": "variantIndex",
+        "desc": "Variation index within that directional slot (`1` = primary, `2` = alternate)."
+      }
+    ],
+    "desc": "Registers a Stylish special move command slot inside an `addMove:` block (paired with `cmn_Stylish_Command`)."
   },
   "1503": {
     "name": "usableByCPU",

@@ -1777,6 +1777,14 @@
     "topDistance",
     "bottomDistance"
   ],
+  "Unknown775": [
+    "param0",
+    "param1"
+  ],
+  "Unknown776": [
+    "param0",
+    "param1"
+  ],
   "hitGravity": [
     "gravity"
   ],
@@ -2142,6 +2150,15 @@
   "counterHitRedRomanCancelTime": [
     "count"
   ],
+  "Unknown970": [
+    "value"
+  ],
+  "Unknown971": [
+    "value"
+  ],
+  "Unknown972": [
+    "value"
+  ],
   "hitStop": [
     "durationFrames"
   ],
@@ -2171,6 +2188,9 @@
   ],
   "pushbackXPerComboScaleCount": [
     "count"
+  ],
+  "Unknown1006": [
+    "value"
   ],
   "forceNextComboScale": [
     "initialProration",
@@ -3382,6 +3402,9 @@
   "enableAll": [
     "enabled"
   ],
+  "Unknown1372": [
+    "enabled"
+  ],
   "forceBloomMaskOn": [
     "enabled"
   ],
@@ -3515,6 +3538,10 @@
   ],
   "stylishBeginCancel": [
     "enabled"
+  ],
+  "Unknown1451": [
+    "commandSlot",
+    "variantIndex"
   ],
   "usableByCPU": [
     "enabled"

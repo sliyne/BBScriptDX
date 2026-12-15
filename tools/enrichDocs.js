@@ -111,10 +111,12 @@ const EXPLICIT_DESCRIPTIONS = {
   1260: "Sets the proximity threshold distance for triggering Close Slash.",
   1329: "Adds a percentage modifier to RISC gauge gain.",
   1330: "Adds an entry to the stylish/nexus combo recipe text display.",
+  1372: "Stylish normal-throw toggle flag (sets an internal flag on grounded normal throws and clears it after active throw frames).",
   1407: "Registers a move name for move list / stylish / input lookup.",
   1424: "Calls the specified subroutine when the move activates without causing an action state transition.",
   1429: "(Not usable) Delegates move availability judgment to the specified subroutine (deprecated/frozen).",
   1433: "Sets hit/blockstun condition requirements for move execution.",
+  1451: "Registers a Stylish special move command slot inside an `addMove:` block (paired with `cmn_Stylish_Command`).",
   1637: "Registers an action state that can cancel this move on whiff (whiff cancel option).",
   1638: "Registers an action state that this move can gatling/cancel into.",
   1648: "Sets whiff cancel timing/next-state flag.",
@@ -855,11 +857,26 @@ const EXPLICIT_ARG_DEFS = {
       { label: "enableAssist", desc: "Enable assist call (`0` = disable, `1` = enable)." }
     ]
   },
+  1372: {
+    args: [{ label: "enabled", desc: "Boolean toggle (`0` = off, `1` = on)." }]
+  },
   1423: { labels: ["groupPriority", "subPriority"] },
   1443: {
     args: [{ label: "distance", desc: "Distance threshold from opponent (compared with `Mem(EnemyDistanceX)`)." }]
   },
   1449: { labels: ["minY", "maxY"] },
+  1451: {
+    args: [
+      {
+        label: "commandSlot",
+        desc: "Stylish directional input slot (`1` = 5SP/Neutral, `2` = 6SP/Forward, `3` = 4SP/Back, `4` = 2SP/Down)."
+      },
+      {
+        label: "variantIndex",
+        desc: "Variation index within that directional slot (`1` = primary, `2` = alternate)."
+      }
+    ]
+  },
   1508: { labels: ["recipeStopType", "timeoutFrames"] },
   1509: { labels: ["inputMask", "holdFrames"] },
   1511: { labels: ["recipeWaitType", "maxWaitFrames"] },
@@ -1378,6 +1395,10 @@ function synthesizeInstructionDesc(id, instr, arcsysEntry) {
   if (/^initializeFor/i.test(name)) {
     const what = splitWords(name.slice(13)).toLowerCase();
     return `Initializes character/object state for ${what}.`;
+  }
+
+  if (/^Unknown(\d+)$/.test(name)) {
+    return `Undocumented BBScript instruction (opcode ${id}).`;
   }
 
   if (arcsysEntry && arcsysEntry.name) {

@@ -9321,6 +9321,13 @@
                 Number,
             ],
         ),
+        1451: (
+            size: 12,
+            args: [
+                Number,
+                Number,
+            ],
+        ),
         1503: (
             size: 8,
             name: "usableByCPU",

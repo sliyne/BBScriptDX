@@ -17,6 +17,7 @@ Another special thanks to the Guilty Gear Strive script modding community
 ## What's New in 0.2.1
 
 - **Stylish BBScript Asset Support**: Added asset discovery, extract/rebuild mapping, Outline filtering, COL matching, and companion resolution for `BBS_XXX_STYLISH.uasset` → `XXX_STYLISH.bbs` and `BBS_XXXEF_STYLISH.uasset` → `XXXEF_STYLISH.bbs` (including numbered variants).
+- **Updated `default.ron`**: Added Stylish-mode opcode **`1451`** (`0x5AB`, size `12`, `[Number, Number]` → `Unknown1451`) plus hover/argument documentation for `Unknown1372` and `Unknown1451`.
 
 ## What's New in 0.2.0
 

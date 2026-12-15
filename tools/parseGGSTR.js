@@ -60,14 +60,9 @@ function parseGGSTR(filePath) {
 
     const body = block.slice(bodyStart + 1, j - 1);
 
-    // ✅ extract name
+    // extract name (fallback to Unknown<id> for unnamed size entries like 1372 / 1451)
     const nameMatch = body.match(/name:\s*"([^"]+)"/);
-    if (!nameMatch) {
-      i = j;
-      continue;
-    }
-
-    const name = nameMatch[1];
+    const name = nameMatch ? nameMatch[1] : `Unknown${id}`;
 
     // ✅ ----------------------------
     // PARSE args FIXED
