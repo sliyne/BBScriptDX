@@ -14,20 +14,29 @@ This project was largely made with AI. My personal view with AI is that it is ac
 Special thanks to Super Continent, Ghost1512201, Rare_Ani, Pangaea, Ryn, and Kaihelios for making open source projects that made this possible.
 Another special thanks to the Guilty Gear Strive script modding community
 
+## What's New in 0.2.0
+
+- **Universal theme & standalone `.bbs` support**: BBScript color customizations now apply globally across VS Code (no per-project setup required to get highlighting, autocomplete, hover docs, or diagnostics in any `.bbs` file).
+- **Two-page Sidebar UI**: Split into **Project / Workflow** and **Editor Settings** tabs with quick switches (Val/Mem preference, helper subroutine visibility, hover toggles, sorting options) plus a compact dropdown color editor.
+- **Complete instruction & argument documentation**: Rebuilt doc generation for all 1,967 instructions and 3,124 arguments in BBScript syntax (`cmd: args`, `Mem(...)`, `s32'...'`, subroutine terminology) with instruction definitions, argument labels, and parameter descriptions shown on hover and in autocomplete.
+- **Smarter snippets & completions**: Nested multi-layer tabstops for `Mem(...)` / `Val(...)` fields, unused-vs-used register indicators with optional unused-first sorting, and input-notation completion (`214K` → matching move state) in `addGatlingOption:` / cancel commands.
+- **Smart Outline & Move List**: Relevance-filtered Outline showing key engine callbacks, moves & followups, gameplay-relevant EF objects, and optional helper subroutines, plus a Move List view with one-click **Duplicate Move**.
+- **Cross-file Ctrl+Click navigation**: Jump to states (`createObject:`, `sendSignalToAction:`, `deactivateObjectByName:`), subroutines (`callSubroutine:`, `callSubroutineWithArgs:`, `CMNEF` `cmn*` lookup), and same-state labels (`gotoLabel*:` / `beginLabel:`).
+- **Hovers, Formatting & Diagnostics**: Sprite hitbox SVG/PNG hover previews, live COL Editor cursor sync, millidegree angle conversions, safe minimal indentation formatting (`Shift+Alt+F`), scoped `gotoLabel` / COL sprite diagnostics, and balanced block-mismatch Quick Fixes.
+- **GGST `.ron` updates**: Fixed block pairing during extract/parse and added instructions `517` (`eventBgmRequest2`), `1330` (`stylishRecipeTextAdd`), `1372`, and variables `435` (`ERendaChain`), `438` (`IsAttackCollision`).
+
 ## Features
 
 ### BBScript language support
 
-- Syntax highlighting for BBScript commands, values, states, labels, variables, and enums (Note: Warnings may appear when referencing sprites, states, or labels outside of the character)
-- Command snippets and context-aware autocomplete
-- Sprite-name autocomplete from the matching COL file
-- Navigation from sprite references in `.bbs` files to their COL entries
-- Shared COL resolution for main and EF scripts:
-  - `XXX.bbs`
-  - `XXXEF.bbs`
-  - `COL_XXX.json`
-- Formatting, reference checks, and editor diagnostics
-- Project-level colors generated into `.vscode/settings.json`
+- Universal syntax highlighting for BBScript commands, values, states, labels, variables, enums, and flow blocks
+- Multi-layer command snippets, `Mem(...)` / `Val(...)` register completion, and input-notation gatling suggestions
+- Complete BBScript-formatted instruction & argument definitions on hover and completion
+- Sprite-name autocomplete, inline sprite hitbox preview hovers, and COL Editor cursor sync from matching `COL_XXX.json` / `COL_CMN.json`
+- Cross-file Ctrl+Click navigation across `XXX.bbs`, `XXXEF.bbs`, and `CMNEF.bbs`
+- Relevance-filtered Outline + Move List with move duplication
+- Indentation formatting, scoped diagnostics, and block-mismatch quick fixes
+- Global BBScript text & hitbox colors configurable from the **Editor Settings** sidebar dropdown or VS Code Settings
 
 ### Asset workflow
 
@@ -91,7 +100,7 @@ The extension uses the bundled Windows tools in `bin/win32-x64/` and the Rust he
 6. Optionally select the Chara root used by the hitbox editor.
 7. Run **Extract** to create editable files.
 
-The selected project receives a `.vscode/settings.json` file containing the default BBScript text colors and hitbox colors. These can be edited freely
+Global VS Code user settings store your default BBScript syntax theme and hitbox colors, and can be edited freely from the sidebar **Editor Settings** tab or Settings JSON.
 
 ## Chara image layout
 

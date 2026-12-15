@@ -71,6 +71,35 @@ class ColCustomEditorProvider {
     );
   }
 
+  async syncOpenSprite(resource, spriteName) {
+    const uri = resource instanceof vscode.Uri ? resource : vscode.Uri.parse(String(resource));
+    const key = uri.toString();
+    const targetFs = (uri.fsPath || "").toLowerCase();
+    const existing = Array.from(this.editors).find(
+      (editor) => editor.uri === key || (targetFs && editor.fsPath.toLowerCase() === targetFs)
+    );
+    if (!existing) return false;
+    await existing.selectSprite(spriteName);
+    return true;
+  }
+
+  async syncSpriteToOpenEditors(spriteName, preferredCharCode = "") {
+    if (!spriteName || this.editors.size === 0) return false;
+    const lower = String(spriteName).toLowerCase();
+    const preferredLower = String(preferredCharCode || "").toLowerCase();
+
+    const editors = Array.from(this.editors);
+    // Priority: preferred character COL -> CMN COL -> any open COL containing the sprite
+    const candidate =
+      editors.find((ed) => ed.shorthand.toLowerCase() === preferredLower && ed.entryNames.has(lower)) ||
+      editors.find((ed) => ed.shorthand.toLowerCase() === "cmn" && ed.entryNames.has(lower)) ||
+      editors.find((ed) => ed.entryNames.has(lower));
+
+    if (!candidate) return false;
+    const delivered = await candidate.selectSprite(spriteName);
+    return delivered !== false;
+  }
+
   async resolveCustomTextEditor(document, webviewPanel) {
     let pendingEditorChanges = 0;
     const documentKey = document.uri.toString();
@@ -97,7 +126,7 @@ class ColCustomEditorProvider {
     };
 
     const selectSprite = async (spriteName) => {
-      await webviewPanel.webview.postMessage({
+      return await webviewPanel.webview.postMessage({
         type: "selectEntryByName",
         entryName: String(spriteName)
       });
@@ -110,6 +139,9 @@ class ColCustomEditorProvider {
     };
     const editorRegistration = {
       uri: documentKey,
+      fsPath: document.uri.fsPath || "",
+      shorthand,
+      entryNames: new Set(),
       panel: webviewPanel,
       refreshCharaFolder,
       selectSprite,
@@ -130,6 +162,9 @@ class ColCustomEditorProvider {
             sensitivity: "base",
             numeric: true
           }));
+        editorRegistration.entryNames = new Set(
+          entries.map((entry) => String(entry.name || "").toLowerCase()).filter(Boolean)
+        );
       } catch (err) {
         error = err instanceof Error ? err.message : String(err);
       }
@@ -514,4 +549,10 @@ function finite(value, fallback) {
   return Number.isFinite(number) ? number : fallback;
 }
 
-module.exports = { ColCustomEditorProvider };
+module.exports = {
+  ColCustomEditorProvider,
+  HITBOX_COLOR_DEFAULTS,
+  HITBOX_COLOR_KEYS,
+  getHitboxColors,
+  resolveAssociatedImage
+};

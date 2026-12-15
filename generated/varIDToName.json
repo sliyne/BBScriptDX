@@ -430,5 +430,7 @@
   "429": "To3ExecSkillsRoleBonus",
   "430": "BlueElectricDamage",
   "432": "Count_MAX",
-  "433": "PlaceHolder"
+  "433": "PlaceHolder",
+  "435": "ERendaChain",
+  "438": "IsAttackCollision"
 }

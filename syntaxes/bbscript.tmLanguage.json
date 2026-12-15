@@ -5,7 +5,7 @@
 
     {
       "name": "keyword.control.state.bbscript",
-      "match": "\\b(beginState|beginSubroutine)\\b"
+      "match": "\\b(beginState|beginSubroutine|preSubroutineBegin|postSubroutineBegin)\\b"
     },
 
     {
@@ -19,13 +19,13 @@
     },
     
     {
-      "name": "keyword.control.block.begin.bbscript",
-      "match": "\\b(if[A-Za-z0-9_]*|else|upon|runOnObject|addMove)\\b"
+      "name": "keyword.control.flow.bbscript",
+      "match": "\\b(if[A-Za-z0-9_]*|else|upon|runOnObject|eventControlObject|addMove|beginStylishComboSlot|beginMeshSet|sfxSetBeginArg|dramaticSetBegin)\\b"
     },
     
     {
-      "name": "keyword.control.block.end.bbscript",
-      "match": "\\b(endIf|endElse|endUpon|endRunOnObject|endMove)\\b"
+      "name": "keyword.control.flow.bbscript",
+      "match": "\\b(endIf|endElse|endUpon|endRunOnObject|endMove|endMeshSet|sfxSetEnd|dramaticSetEnd)\\b"
     },
 
     {
@@ -88,7 +88,7 @@
 
     {
       "name": "constant.other.s32.bbscript",
-      "match": "s32'[^']*'"
+      "match": "s(32|16)'[^']*'"
     },
 
     {

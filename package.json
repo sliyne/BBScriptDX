@@ -2,7 +2,7 @@
   "name": "bbscript-extension",
   "displayName": "BBScriptDX",
   "description": "BBScript language support, asset conversion workflows, and a visual COL hitbox editor.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "sliyne",
   "license": "MIT",
   "repository": {
@@ -15,6 +15,7 @@
   "homepage": "https://github.com/sliyne/BBScriptDX#readme",
   "main": "./src/extension.js",
   "activationEvents": [
+    "onStartupFinished",
     "onLanguage:bbscript",
     "onCustomEditor:bbscript.colEditor",
     "onCommand:bbscript.openColEditor"
@@ -45,7 +46,7 @@
       {
         "command": "leaveSnippet",
         "key": "enter",
-        "when": "editorTextFocus && editorLangId == bbscript && inSnippetMode"
+        "when": "editorTextFocus && editorLangId == bbscript && inSnippetMode && !suggestWidgetVisible"
       }
     ],
     "commands": [
@@ -108,6 +109,15 @@
       {
         "command": "bbscript.openColEditor",
         "title": "BBScript: Open COL Editor"
+      },
+      {
+        "command": "bbscript.applyDefaultTheme",
+        "title": "BBScript: Apply Default Color Theme Globally"
+      },
+      {
+        "command": "bbscript.duplicateMove",
+        "title": "BBScript: Duplicate Move",
+        "icon": "$(copy)"
       }
     ],
     "customEditors": [
@@ -136,6 +146,18 @@
           "when": "resourceFilename =~ /^COL_.*\\.json$/i",
           "group": "navigation@100"
         }
+      ],
+      "view/item/context": [
+        {
+          "command": "bbscript.duplicateMove",
+          "when": "view == bbscript.movesTree && viewItem == bbscriptMove",
+          "group": "inline@1"
+        },
+        {
+          "command": "bbscript.duplicateMove",
+          "when": "view == bbscript.movesTree && viewItem == bbscriptMove",
+          "group": "navigation@1"
+        }
       ]
     },
     "viewsContainers": {
@@ -153,77 +175,181 @@
           "type": "webview",
           "id": "bbscript.sidebar",
           "name": "Workflow"
+        },
+        {
+          "type": "tree",
+          "id": "bbscript.movesTree",
+          "name": "Moves"
         }
       ]
     },
-    "textMateRules": [
-      {
-        "scope": "keyword.control.state.bbscript",
-        "settings": {
-          "foreground": "#FF6B6B"
-        }
+    "configurationDefaults": {
+      "[bbscript]": {
+        "editor.semanticHighlighting.enabled": false,
+        "editor.suggest.snippetsPreventQuickSuggestions": false
       },
-      {
-        "scope": "keyword.control.state.end.bbscript",
-        "settings": {
-          "foreground": "#FF6B6B"
-        }
-      },
-      {
-        "scope": "keyword.control.flow.bbscript",
-        "settings": {
-          "foreground": "#9B5DE5"
-        }
-      },
-      {
-        "scope": "keyword.control.jump.bbscript",
-        "settings": {
-          "foreground": "#FF9E9E"
-        }
-      },
-      {
-        "scope": "support.function.sprite.bbscript",
-        "settings": {
-          "foreground": "#FFD166",
-          "fontStyle": "bold"
-        }
-      },
-      {
-        "scope": "support.function.variable.modify.bbscript",
-        "settings": {
-          "foreground": "#6BCB77"
-        }
-      },
-      {
-        "scope": "entity.name.function.bbscript",
-        "settings": {
-          "foreground": "#F4E285"
-        }
-      },
-      {
-        "scope": "constant.other.s32.bbscript",
-        "settings": {
-          "foreground": "#FFA94D"
-        }
-      },
-      {
-        "scope": "support.function.mem.bbscript",
-        "settings": {
-          "foreground": "#3A86FF",
-          "fontStyle": "bold"
-        }
-      },
-      {
-        "scope": "support.function.val.bbscript",
-        "settings": {
-          "foreground": "#56B6C2",
-          "fontStyle": "bold"
-        }
+      "editor.tokenColorCustomizations": {
+        "textMateRules": [
+          {
+            "scope": "support.function.sprite.bbscript",
+            "settings": {
+              "foreground": "#FCFC62",
+              "fontStyle": "bold"
+            }
+          },
+          {
+            "scope": "keyword.instruction.bbscript",
+            "settings": {
+              "foreground": "#FFE285"
+            }
+          },
+          {
+            "scope": "keyword.control.state.end.bbscript",
+            "settings": {
+              "foreground": "#FF6B6B"
+            }
+          },
+          {
+            "scope": "keyword.control.state.bbscript",
+            "settings": {
+              "foreground": "#FF6B6B"
+            }
+          },
+          {
+            "scope": "keyword.control.flow.bbscript",
+            "settings": {
+              "foreground": "#9B5DE5"
+            }
+          },
+          {
+            "scope": "keyword.control.jump.bbscript",
+            "settings": {
+              "foreground": "#FF9E9E"
+            }
+          },
+          {
+            "scope": "support.function.variable.modify.bbscript",
+            "settings": {
+              "foreground": "#8AEA92"
+            }
+          },
+          {
+            "scope": "entity.name.function.bbscript",
+            "settings": {
+              "foreground": "#F7DBA7"
+            }
+          },
+          {
+            "scope": "constant.other.s32.bbscript",
+            "settings": {
+              "foreground": "#FFBC42"
+            }
+          },
+          {
+            "scope": "keyword.hit.bbscript",
+            "settings": {
+              "foreground": "#FF6B6B"
+            }
+          },
+          {
+            "scope": "support.function.mem.bbscript",
+            "settings": {
+              "foreground": "#32CBFF",
+              "fontStyle": "bold"
+            }
+          },
+          {
+            "scope": "support.function.val.bbscript",
+            "settings": {
+              "foreground": "#00E8FC",
+              "fontStyle": "bold"
+            }
+          },
+          {
+            "scope": "variable.other.bbscript",
+            "settings": {
+              "foreground": "#FFEBEC",
+              "fontStyle": "bold"
+            }
+          },
+          {
+            "scope": "constant.language.enum.bbscript",
+            "settings": {
+              "foreground": "#FF9000"
+            }
+          },
+          {
+            "scope": "constant.numeric.bbscript",
+            "settings": {
+              "foreground": "#E9FFF9"
+            }
+          }
+        ]
       }
-    ],
+    },
     "configuration": {
       "title": "BBScript Support",
       "properties": {
+        "bbscript.outline.filterByRelevance": {
+          "type": "boolean",
+          "default": true,
+          "description": "Filter Outline symbols to important callbacks, moves, and gameplay-relevant objects."
+        },
+        "bbscript.outline.showHelperSubroutines": {
+          "type": "boolean",
+          "default": true,
+          "description": "Include helper subroutines in the filtered Outline (always excludes move hit-data attack subroutines)."
+        },
+        "bbscript.outline.showLabels": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show beginLabel declarations as sub-elements inside states and subroutines in the Outline."
+        },
+        "bbscript.snippets.autoCloseBlocks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically insert indented body and matching end instruction when autocompleting block starters."
+        },
+        "bbscript.snippets.preferMemOverVal": {
+          "type": "boolean",
+          "default": false,
+          "description": "Default AccessedValue snippets to Mem(...) first instead of Val(...)."
+        },
+        "bbscript.completion.includeCmnEf": {
+          "type": "boolean",
+          "default": true,
+          "description": "Include cmn* targets from CMNEF.bbs in s32'...' autocomplete."
+        },
+        "bbscript.completion.sortUnusedRegistersFirst": {
+          "type": "boolean",
+          "default": false,
+          "description": "Sort unused registers above used registers in Mem(...) autocomplete."
+        },
+        "bbscript.hover.paramInfo": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show instruction parameter names when hovering BBScript commands or arguments."
+        },
+        "bbscript.hover.angleConversions": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show degree conversions when hovering BBScript angle arguments."
+        },
+        "bbscript.hover.spritePreview": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show sprite image and hitbox/hurtbox preview when hovering sprite instructions."
+        },
+        "bbscript.colSync.followCursor": {
+          "type": "boolean",
+          "default": false,
+          "description": "Sync the active sprite line under the cursor to an open COL Editor."
+        },
+        "bbscript.autoApplyColorTheme": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically apply default BBScript TextMate colors globally in VS Code User settings."
+        },
         "bbscript.hitboxColors.hurtbox": {
           "type": "string",
           "format": "color-hex",
@@ -340,6 +466,9 @@
         }
       }
     }
+  },
+  "scripts": {
+    "package": "vsce package -o BBScriptDX-0.2.0.vsix"
   },
   "devDependencies": {
     "@vscode/vsce": "^4.0.0"

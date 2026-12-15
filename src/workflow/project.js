@@ -25,31 +25,6 @@ async function selectProjectFolder(context) {
   await initializeProject(context, projectRoot);
 }
 
-function ensureWorkspaceSettings(projectRoot) {
-  // Template file inside the extension repo
-  const templateSettingsPath = path.resolve(__dirname, "../../.vscode/settings.json");
-
-  // Target file inside the selected BBScript project
-  const projectVscodeDir = path.join(projectRoot, ".vscode");
-  const projectSettingsPath = path.join(projectVscodeDir, "settings.json");
-
-  if (!fs.existsSync(templateSettingsPath)) {
-    throw new Error(`Template settings.json not found: ${templateSettingsPath}`);
-  }
-
-  if (!fs.existsSync(projectVscodeDir)) {
-    fs.mkdirSync(projectVscodeDir, { recursive: true });
-  }
-
-  // Create only if missing so we do not overwrite a user's existing workspace settings
-  if (!fs.existsSync(projectSettingsPath)) {
-    fs.copyFileSync(templateSettingsPath, projectSettingsPath);
-    log(`Created workspace settings: ${projectSettingsPath}`);
-  }
-
-  return projectSettingsPath;
-}
-
 async function initializeProject(context, projectRoot) {
   ensureProjectFolders(projectRoot);
 
@@ -64,11 +39,8 @@ async function initializeProject(context, projectRoot) {
     log(`Created project config: ${configPath}`);
   }
 
-  const settingsPath = ensureWorkspaceSettings(projectRoot);
-
   await setProjectFolder(context, projectRoot);
   info(`Selected BBScript project: ${projectRoot}`);
-  info(`Workspace settings ensured: ${settingsPath}`);
 }
 
 function loadProjectConfig(projectRoot) {

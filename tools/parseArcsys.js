@@ -1,35 +1,38 @@
 const fs = require("fs");
 
-function parseArcsys(filePath) {
-  const text = fs.readFileSync(filePath, "utf8");
-
+/**
+ * Parse ArcsysRonGGST.ron (JSON-formatted dataset) into instruction maps keyed by ID.
+ * Keeps `parseArcsys(filePath)` compatible with build.js while preserving full argument
+ * and enum/variable metadata via `parseArcsysFull(filePath)`.
+ */
+function parseArcsysFull(filePath) {
+  const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
+  const rawInstructions = data.Instructions || {};
   const instructions = {};
 
-  // ✅ Match JSON-style entries like:
-  // "640": { ... "desc": "..." }
-  const regex = /"(\d+)"\s*:\s*\{([\s\S]*?)\}/g;
-
-  let match;
-
-  while ((match = regex.exec(text))) {
-    const id = Number(match[1]);
-    const body = match[2];
-
-    // ✅ extract desc
-    const descMatch = body.match(/"desc"\s*:\s*"([\s\S]*?)"/);
-
-    if (descMatch) {
-      const desc = descMatch[1].replace(/\\n/g, "\n");
-
-      instructions[id] = {
-        desc
-      };
-    }
+  for (const [id, entry] of Object.entries(rawInstructions)) {
+    if (!entry || typeof entry !== "object") continue;
+    const desc = typeof entry.desc === "string" ? entry.desc.trim() : "";
+    instructions[Number(id)] = {
+      name: entry.name || "",
+      arguments: Array.isArray(entry.arguments) ? entry.arguments : [],
+      desc,
+      indent: entry.indent ?? null
+    };
   }
 
-  console.log(`✅ Parsed ${Object.keys(instructions).length} descriptions`);
+  return {
+    instructions,
+    variables: data.Variables || {},
+    enums: data.Enums || {}
+  };
+}
 
+function parseArcsys(filePath) {
+  const { instructions } = parseArcsysFull(filePath);
+  const withDesc = Object.values(instructions).filter((x) => x.desc).length;
+  console.log(`Parsed ${withDesc} descriptions (${Object.keys(instructions).length} total entries)`);
   return instructions;
 }
 
-module.exports = { parseArcsys };
+module.exports = { parseArcsys, parseArcsysFull };

@@ -1,8 +1,23 @@
 const vscode = require("vscode");
 const { ColCustomEditorProvider } = require("./ColCustomEditorProvider");
 
+let activeColProvider = null;
+
+function getColProvider() {
+  return activeColProvider;
+}
+
 function registerColEditor(context) {
   const provider = new ColCustomEditorProvider(context);
+  activeColProvider = provider;
+
+  context.subscriptions.push(
+    vscode.workspace.onDidChangeConfiguration((event) => {
+      if (event.affectsConfiguration("bbscript.hitboxColors")) {
+        provider.refreshHitboxColors();
+      }
+    })
+  );
 
   context.subscriptions.push(
     vscode.window.registerCustomEditorProvider(
@@ -55,8 +70,10 @@ function registerColEditor(context) {
       );
     })
   );
+  return provider;
 }
 
 module.exports = {
   registerColEditor,
+  getColProvider
 };

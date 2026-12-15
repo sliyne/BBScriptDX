@@ -4,7 +4,11 @@
     {
       "name": "Run BBScript Extension",
       "type": "extensionHost",
-      "request": "launch"
+      "request": "launch",
+      "args": [
+        "--extensionDevelopmentPath=${workspaceFolder}",
+        "--disable-extension=sliyne.bbscript-extension"
+      ]
     }
   ]
 }

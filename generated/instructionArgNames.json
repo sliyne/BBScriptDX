@@ -1,0 +1,6732 @@
+{
+  "beginState": [
+    "stateName"
+  ],
+  "endState": [],
+  "sprite": [
+    "spriteName",
+    "durationFrames"
+  ],
+  "endLabel": [],
+  "if": [
+    "condition"
+  ],
+  "endIf": [],
+  "ifOperation": [
+    "operation",
+    "leftOperand",
+    "rightOperand"
+  ],
+  "ifNot": [
+    "condition"
+  ],
+  "ifOpponentCharacter": [
+    "characterCode"
+  ],
+  "else": [],
+  "endElse": [],
+  "beginLabel": [
+    "label"
+  ],
+  "gotoLabel": [
+    "label"
+  ],
+  "gotoIfOperation": [
+    "label",
+    "operation",
+    "leftOperand",
+    "rightOperand"
+  ],
+  "gotoLabelRequests": [
+    "label"
+  ],
+  "beginSubroutine": [
+    "subroutineName"
+  ],
+  "endSubroutine": [],
+  "callSubroutine": [
+    "subroutineName"
+  ],
+  "exitState": [],
+  "deactivateObjectById": [
+    "objType"
+  ],
+  "deactivateCurrentObject": [],
+  "upon": [
+    "interruptType"
+  ],
+  "endUpon": [],
+  "clearRegisteredUponCode": [
+    "interruptType"
+  ],
+  "gotoLabelIf": [
+    "label",
+    "opd"
+  ],
+  "gotoLabelIfNot": [
+    "label",
+    "opd"
+  ],
+  "setSpriteTime": [
+    "time",
+    "opd"
+  ],
+  "jumpToState": [
+    "stateName"
+  ],
+  "jumpToStateIfNotSame": [
+    "stateName"
+  ],
+  "jumpToStateIfNot": [
+    "requiredCurrentState",
+    "nextState"
+  ],
+  "ifPlayerCharacter": [
+    "characterCode"
+  ],
+  "gotoForLoop": [
+    "label",
+    "operation",
+    "leftType",
+    "leftOperand",
+    "rightType",
+    "rightOperand"
+  ],
+  "deactivateObjectByName": [
+    "actionName"
+  ],
+  "findState": [
+    "stateName",
+    "stackSlot",
+    "iteratorType",
+    "iteratorVar"
+  ],
+  "interruptAction": [
+    "interruptType",
+    "actname"
+  ],
+  "gotoLabelUpon": [
+    "interruptType",
+    "label"
+  ],
+  "setEventTrigger": [
+    "interruptType",
+    "triggerParam"
+  ],
+  "setEventTrigger2": [
+    "interruptType",
+    "triggerParam"
+  ],
+  "deactivateObjectByNameExceptSelf": [
+    "actionName"
+  ],
+  "ifOnFrame": [
+    "frameIndex"
+  ],
+  "endRunOnObject": [],
+  "runOnObject": [
+    "type"
+  ],
+  "stackObjectEx": [
+    "parent",
+    "stackID",
+    "type",
+    "stackID1"
+  ],
+  "stackObject": [
+    "stackID",
+    "type"
+  ],
+  "operation1": [
+    "operation",
+    "operandType",
+    "operand"
+  ],
+  "modifyVar2": [
+    "operation",
+    "leftOperand",
+    "rightOperand"
+  ],
+  "storeValue": [
+    "destination",
+    "source"
+  ],
+  "ifOpponentCharacterMain": [
+    "name"
+  ],
+  "checkInput": [
+    "inputID"
+  ],
+  "checkMoveFlag": [
+    "condID"
+  ],
+  "calcRound": [
+    "value",
+    "bounds"
+  ],
+  "isObjectActive": [
+    "objType"
+  ],
+  "modifyVarAfterOperation": [
+    "operation",
+    "leftOperand",
+    "rightOperand",
+    "destination"
+  ],
+  "storeValueFromObject": [
+    "destObject",
+    "destVar",
+    "sourceObject",
+    "sourceVar"
+  ],
+  "modifyVar": [
+    "operation",
+    "targetVariable",
+    "modificationAmount"
+  ],
+  "checkIfObjectStopped": [
+    "objType"
+  ],
+  "pauseSprite": [
+    "on"
+  ],
+  "setObjectPriority": [
+    "priority"
+  ],
+  "worldOutToEliminate": [
+    "on"
+  ],
+  "getTrainingItemVal": [
+    "itemKey",
+    "destinationType",
+    "destinationVar"
+  ],
+  "calcDistance": [
+    "fromObject",
+    "fromPosition",
+    "toObject",
+    "toPosition"
+  ],
+  "checkEnemyNameNotBoss": [
+    "name"
+  ],
+  "posTypeToVar": [
+    "targetObject",
+    "positionAnchor",
+    "xDestVar",
+    "yDestVar"
+  ],
+  "checkTeamMemberName": [
+    "name"
+  ],
+  "checkTeamMemberAlive": [
+    "name"
+  ],
+  "checkEnemyTeamMemberName": [
+    "name"
+  ],
+  "checkEnemyTeamMemberAlive": [
+    "name"
+  ],
+  "checkEnemyPhysique": [
+    "physique"
+  ],
+  "ifPlayerAlive": [
+    "memberSlotIndex"
+  ],
+  "ifEnemyPlayerAlive": [
+    "memberSlotIndex"
+  ],
+  "deactivateObjectByNameAll": [
+    "name"
+  ],
+  "removeStackObjectSelf": [],
+  "checkTeamMember": [
+    "name"
+  ],
+  "checkEnemyCharacterAttributeType": [
+    "attrType"
+  ],
+  "ifGameMode": [
+    "gameMode"
+  ],
+  "callSubroutineWithArgs": [
+    "subroutineName",
+    "arg0",
+    "arg1",
+    "arg2",
+    "arg3"
+  ],
+  "jumpToStateKeepDamage": [
+    "name"
+  ],
+  "preSubroutineBegin": [
+    "subroutineName"
+  ],
+  "postSubroutineBegin": [
+    "subroutineName"
+  ],
+  "returnValue": [
+    "returnValueType",
+    "returnValue"
+  ],
+  "setPositionX": [
+    "posX"
+  ],
+  "setRawPositionX": [
+    "posX"
+  ],
+  "addPositionX": [
+    "posXType",
+    "posX"
+  ],
+  "addRawPositionX": [
+    "posXType",
+    "posX"
+  ],
+  "pushPositionX": [],
+  "popPositionX": [],
+  "setPositionY": [
+    "posY"
+  ],
+  "addPositionY": [
+    "posYType",
+    "posY"
+  ],
+  "pushPositionY": [],
+  "popPositionY": [],
+  "randomAddPositionX": [
+    "min",
+    "max"
+  ],
+  "randomAddPositionY": [
+    "min",
+    "max"
+  ],
+  "randomAddRawPositionX": [
+    "min",
+    "max"
+  ],
+  "physicsXImpulse": [
+    "velocityX"
+  ],
+  "physicsXImpulseRaw": [
+    "velocityX"
+  ],
+  "addVelocityX": [
+    "velocityXType",
+    "velocityX"
+  ],
+  "addVelocityXRaw": [
+    "velocityXType",
+    "velocityX"
+  ],
+  "pushVelocityX": [],
+  "popVelocityX": [],
+  "velocityXPercent": [
+    "percent"
+  ],
+  "physicsYImpulse": [
+    "velocityY"
+  ],
+  "addVelocityY": [
+    "velocityYType",
+    "velocityY"
+  ],
+  "pushVelocityY": [],
+  "popVelocityY": [],
+  "velocityYPercent": [
+    "percent"
+  ],
+  "randomAddVelocityX": [
+    "min",
+    "max"
+  ],
+  "randomAddVelocityY": [
+    "min",
+    "max"
+  ],
+  "randomAddRawVelocityX": [
+    "min",
+    "max"
+  ],
+  "setAcceleration": [
+    "acceleration"
+  ],
+  "setRawAcceleration": [
+    "acceleration"
+  ],
+  "addAcceleration": [
+    "acceleration"
+  ],
+  "addRawAcceleration": [
+    "acceleration"
+  ],
+  "pushAcceleration": [],
+  "popAcceleration": [],
+  "accelerationPercent": [
+    "percent"
+  ],
+  "setGravity": [
+    "gravity"
+  ],
+  "addGravity": [
+    "gravity"
+  ],
+  "pushGravity": [],
+  "popGravity": [],
+  "gravityPercent": [
+    "percent"
+  ],
+  "randomAddAcceleration": [
+    "min",
+    "max"
+  ],
+  "randomAddGravity": [
+    "min",
+    "max"
+  ],
+  "randomAddAccelerationRaw": [
+    "min",
+    "max"
+  ],
+  "resetGravity": [],
+  "defaultGravity": [],
+  "setInertia": [
+    "inertia"
+  ],
+  "setInertiaRaw": [
+    "inertia"
+  ],
+  "addInertia": [
+    "inertia"
+  ],
+  "addInertiaRaw": [
+    "inertia"
+  ],
+  "pushInertia": [],
+  "popInertia": [],
+  "inertiaPercent": [
+    "percent"
+  ],
+  "ignoreInertia": [
+    "on"
+  ],
+  "randomAddInertia": [
+    "min",
+    "max"
+  ],
+  "randomAddRawInertia": [
+    "min",
+    "max"
+  ],
+  "defaultGravity2": [],
+  "setObjectWidth": [
+    "width"
+  ],
+  "addObjectWidth": [
+    "width"
+  ],
+  "objectWidthPercent": [
+    "width"
+  ],
+  "setObjectWidthScaleSpeed": [
+    "width"
+  ],
+  "addObjectWidthScaleSpeed": [
+    "width"
+  ],
+  "objectWidthScaleSpeedPercent": [
+    "width"
+  ],
+  "randomAddObjectWidth": [
+    "min",
+    "max"
+  ],
+  "randomAddObjectWidthScaleSpeed": [
+    "min",
+    "max"
+  ],
+  "setObjectHeight": [
+    "scaleFactor"
+  ],
+  "addObjectHeight": [
+    "scaleFactor"
+  ],
+  "objectHeightPercent": [
+    "percent"
+  ],
+  "setObjectHeightScaleSpeed": [
+    "speed"
+  ],
+  "addObjectHeightScaleSpeed": [
+    "speed"
+  ],
+  "objectHeightScaleSpeedPercent": [
+    "speed"
+  ],
+  "randomAddObjectHeight": [
+    "min",
+    "max"
+  ],
+  "randomAddObjectHeightScaleSpeed": [
+    "min",
+    "max"
+  ],
+  "setAngle": [
+    "angle"
+  ],
+  "addAngle": [
+    "angle"
+  ],
+  "setAngleSpeed": [
+    "speed"
+  ],
+  "addAngleSpeed": [
+    "speed"
+  ],
+  "angleSpeedPercent": [
+    "speed"
+  ],
+  "randomAddAngle": [
+    "min",
+    "max"
+  ],
+  "randomAddAngleSpeed": [
+    "min",
+    "max"
+  ],
+  "randomAngle": [],
+  "setTransformCenterX": [
+    "pivotOffsetX"
+  ],
+  "setTransformCenterY": [
+    "pivotOffsetY"
+  ],
+  "setSpeedTimeLimit": [
+    "speed"
+  ],
+  "setBoundRate": [
+    "percent"
+  ],
+  "haltMomentum": [
+    "bResetInertia"
+  ],
+  "moveObjectToCollisionPoint": [
+    "object",
+    "collisionType",
+    "num"
+  ],
+  "moveToObject": [
+    "object"
+  ],
+  "moveObjectToOtherObject": [
+    "srcObject",
+    "dstObject"
+  ],
+  "setObjectDepth": [
+    "posZ"
+  ],
+  "addObjectDepth": [
+    "posZ"
+  ],
+  "objectDepthPercent": [
+    "percent"
+  ],
+  "setObjectDepthScaleSpeed": [
+    "speed"
+  ],
+  "addObjectDepthScaleSpeed": [
+    "speed"
+  ],
+  "objectDepthScaleSpeedPercent": [
+    "speed"
+  ],
+  "randomAddObjectDepth": [
+    "min",
+    "max"
+  ],
+  "randomAddObjectDepthScaleSpeed": [
+    "min",
+    "max"
+  ],
+  "setObjectSize": [
+    "scaleFactor"
+  ],
+  "addObjectSize": [
+    "scaleFactor"
+  ],
+  "objectSizePercent": [
+    "percent"
+  ],
+  "setObjectSizeScaleSpeed": [
+    "speed"
+  ],
+  "addObjectSizeScaleSpeed": [
+    "speed"
+  ],
+  "objectSizeScaleSpeedPercent": [
+    "speed"
+  ],
+  "randomAddObjectSize": [
+    "min",
+    "max"
+  ],
+  "randomAddObjectSizeScaleSpeed": [
+    "min",
+    "max"
+  ],
+  "warp": [
+    "targetObject",
+    "posType",
+    "offsetX",
+    "offsetY",
+    "time"
+  ],
+  "warpToOffset": [
+    "targetObject",
+    "posType",
+    "offsetX",
+    "offsetY",
+    "time"
+  ],
+  "warpWithArg": [
+    "targetObject",
+    "posType",
+    "offsetX",
+    "offsetY",
+    "time",
+    "selfDirOffset"
+  ],
+  "offsetAngleY": [
+    "angleOffset",
+    "modeFlags"
+  ],
+  "setAngleBySpeed": [
+    "speed"
+  ],
+  "setSpeedByCPC": [
+    "speed",
+    "angle"
+  ],
+  "setSpeedByAngle": [
+    "speed",
+    "angle"
+  ],
+  "randomAddObjectSizeFix": [
+    "min",
+    "max"
+  ],
+  "randomAddObjectSizeScaleSpeedFix": [
+    "min",
+    "max"
+  ],
+  "setStartupPos": [
+    "x",
+    "y"
+  ],
+  "resetHomingJump": [
+    "maxCount",
+    "resetFlag",
+    "option"
+  ],
+  "velocityXRate": [
+    "percent"
+  ],
+  "ExTempPerSpeedX": [
+    "speed"
+  ],
+  "ignoreSpeedTimeX": [
+    "ignored"
+  ],
+  "setPositionXInBattle": [
+    "posX"
+  ],
+  "setRawPositionXInBattle": [
+    "posX"
+  ],
+  "LimitInertia": [
+    "inertiaType",
+    "inertia"
+  ],
+  "setAngleX": [
+    "angle"
+  ],
+  "setAngleY": [
+    "angle"
+  ],
+  "grabOrRelease": [],
+  "hit": [],
+  "recoveryState": [],
+  "disableHitForSprite": [],
+  "disableHitForState": [
+    "disabled"
+  ],
+  "useCenterOffset": [
+    "enableX",
+    "enableY"
+  ],
+  "flipDirection": [],
+  "faceOpponent": [],
+  "faceLeft": [],
+  "faceRight": [],
+  "normalAttack": [],
+  "specialAttack": [],
+  "overdriveAttack": [],
+  "instantKillAttack": [],
+  "romanCancelAttack": [],
+  "setPushboxWidthFront": [
+    "widthType",
+    "width"
+  ],
+  "setPushboxWidth": [
+    "width"
+  ],
+  "setPushboxHeight": [
+    "scaleFactor"
+  ],
+  "setNoCollision": [
+    "enablePushbox"
+  ],
+  "pushboxCollisionSameSide": [
+    "enabled"
+  ],
+  "setZVal": [
+    "zOffset"
+  ],
+  "addZVal": [
+    "zOffset"
+  ],
+  "pushboxFix": [
+    "enabled"
+  ],
+  "ignorePushboxPlayer": [
+    "ignored"
+  ],
+  "ignorePushboxEnemy": [
+    "ignored"
+  ],
+  "ignorePushboxGhost": [
+    "ignored"
+  ],
+  "ignorePushboxServantA": [
+    "ignored"
+  ],
+  "ignorePushboxServantB": [
+    "ignored"
+  ],
+  "ignorePushboxServantC": [
+    "ignored"
+  ],
+  "pushCollisionOnPlayersOnly": [
+    "enabled"
+  ],
+  "setVariableZPosition": [
+    "zOffset"
+  ],
+  "setZOffset": [
+    "zOffset"
+  ],
+  "checkScreenSideCollisions": [
+    "enabled"
+  ],
+  "checkScreenCollision": [
+    "enabled"
+  ],
+  "forceShadowOff": [
+    "enabled"
+  ],
+  "checkCeilingCollision": [
+    "enabled"
+  ],
+  "superFreeze": [
+    "worldStopType",
+    "exPoint",
+    "playerStopFrames",
+    "enemyStopFrames"
+  ],
+  "forceBackPosition": [
+    "enabled"
+  ],
+  "attackOnlyHitMainPlayers": [
+    "enabled"
+  ],
+  "cancelWorldStop": [],
+  "setCommonActionMark": [
+    "actionMarkFlags"
+  ],
+  "addCommonActionMark": [
+    "actionMarkFlags"
+  ],
+  "commonActionMarkPercent": [
+    "percent"
+  ],
+  "flagAddCommonActionMark": [
+    "actionMarkFlags"
+  ],
+  "flagDeleteCommonActionMark": [
+    "actionMarkFlags"
+  ],
+  "forceFloorReflectOff": [
+    "enabled"
+  ],
+  "autoFloorEffectOn": [
+    "enabled"
+  ],
+  "sustainRepulsion": [
+    "enabled"
+  ],
+  "worldCollision": [
+    "enabled"
+  ],
+  "setMaxActionTime": [
+    "durationFrames"
+  ],
+  "setAttackObjectMax": [
+    "maxObjects"
+  ],
+  "keepAirDash": [
+    "enabled"
+  ],
+  "tensionUsage": [
+    "tensionDelta"
+  ],
+  "addDefence": [
+    "defenseDelta"
+  ],
+  "ignoreSuperFreezeFromAlly": [
+    "ignored"
+  ],
+  "ignoreSuperFreeze": [
+    "ignored"
+  ],
+  "tensionCooldown": [
+    "tensionDelta"
+  ],
+  "burstCooldown": [
+    "burstDelta"
+  ],
+  "ignoreDeactivate": [
+    "ignored"
+  ],
+  "forceDeactivateObjects": [],
+  "startupDestructiveFinishBG": [],
+  "startDestructiveFinish": [],
+  "endDestructiveFinish": [],
+  "forceStopAssistAttack": [],
+  "forceStopEnemyAssistAttack": [],
+  "forceStopAllAssistAttack": [],
+  "dmgGuardStopCount": [],
+  "removeAllRisc": [],
+  "reAttackInterupt": [
+    "enabled"
+  ],
+  "tensionReduce": [
+    "targetObject",
+    "reductionAmount",
+    "flags"
+  ],
+  "setPaletteId": [
+    "paletteIndex"
+  ],
+  "setAlphaColor": [
+    "alpha"
+  ],
+  "addAlphaColor": [
+    "alpha"
+  ],
+  "alphaColorPercent": [
+    "percent"
+  ],
+  "setAlphaColorSpeed": [
+    "speed"
+  ],
+  "ddAlphaColorSpeed": [
+    "speed"
+  ],
+  "alphaColorSpeedPercent": [
+    "speed"
+  ],
+  "setRedColor": [
+    "red"
+  ],
+  "addRedColor": [
+    "red"
+  ],
+  "redColorPercent": [
+    "percent"
+  ],
+  "setRedColorSpeed": [
+    "speed"
+  ],
+  "addRedColorSpeed": [
+    "speed"
+  ],
+  "redColorSpeedPercent": [
+    "speed"
+  ],
+  "setGreenColor": [
+    "green"
+  ],
+  "addGreenColor": [
+    "green"
+  ],
+  "greenColorPercent": [
+    "percent"
+  ],
+  "setGreenColorSpeed": [
+    "speed"
+  ],
+  "addGreenColorSpeed": [
+    "speed"
+  ],
+  "greenColorSpeedPercent": [
+    "speed"
+  ],
+  "setBlueColor": [
+    "blue"
+  ],
+  "addBlueColor": [
+    "blue"
+  ],
+  "blueColorPercent": [
+    "percent"
+  ],
+  "setBlueColorSpeed": [
+    "speed"
+  ],
+  "addBlueColorSpeed": [
+    "speed"
+  ],
+  "blueColorSpeedPercent": [
+    "speed"
+  ],
+  "setDestColor": [
+    "targetColorRGB",
+    "durationFrames"
+  ],
+  "setColor": [
+    "rgbaColor"
+  ],
+  "setColorRGBA": [
+    "r",
+    "g",
+    "b",
+    "a"
+  ],
+  "requestShake": [
+    "shakeStrength",
+    "durationFrames"
+  ],
+  "afterImage": [
+    "afterImageMode"
+  ],
+  "afterImageType": [
+    "afterImageMode"
+  ],
+  "toggleBlendNormal": [],
+  "forceEnableBlendNormal": [],
+  "forceEnableBlendAdd": [],
+  "forceEnableBlendHalfAdd": [],
+  "forceEnableBlendSub": [],
+  "setDestColorRGBA": [
+    "r",
+    "g",
+    "b",
+    "a",
+    "time"
+  ],
+  "disableDisplay2D": [
+    "disabled"
+  ],
+  "overrideAddColor": [
+    "r",
+    "g",
+    "b",
+    "a"
+  ],
+  "overrideMulColor": [
+    "r",
+    "g",
+    "b",
+    "a"
+  ],
+  "overrideLightColor": [
+    "r",
+    "g",
+    "b",
+    "a"
+  ],
+  "overrideAmbientColor": [
+    "r",
+    "g",
+    "b",
+    "a"
+  ],
+  "resetCharacterColor": [
+    "restoreMode"
+  ],
+  "enableDarkArea": [
+    "enabled"
+  ],
+  "setBgmVolume": [
+    "volume",
+    "time"
+  ],
+  "setSfxVolume": [
+    "volume",
+    "time"
+  ],
+  "setWorldSaturation": [
+    "saturation",
+    "time"
+  ],
+  "setMotionBlurAmount": [
+    "amount"
+  ],
+  "resetMotionBlurAmount": [],
+  "distortionTexture": [
+    "enabled"
+  ],
+  "setDistortionTextureLevel": [
+    "distortionLevel"
+  ],
+  "setDistortionLevelSpeed": [
+    "speed"
+  ],
+  "startShenronSystem": [],
+  "finishShenronSystem": [],
+  "openShenronUI": [
+    "value"
+  ],
+  "closeShenronUI": [],
+  "decideShenronWish": [],
+  "executeShenronWish": [],
+  "hideBG": [
+    "enabled"
+  ],
+  "displayShenron": [
+    "enabled"
+  ],
+  "startShenronCountdown": [],
+  "shenronVoice": [],
+  "setPostProcessSaturation": [
+    "start",
+    "end",
+    "time"
+  ],
+  "setPostProcessDOF": [
+    "param0",
+    "param1",
+    "param2",
+    "param3",
+    "param4",
+    "param5",
+    "param6"
+  ],
+  "focalDistance": [
+    "beginDistance",
+    "endDistance",
+    "durationFrames"
+  ],
+  "focalRegion": [
+    "beginRegion",
+    "endRegion",
+    "durationFrames"
+  ],
+  "focalNearTransition": [
+    "beginNearTransition",
+    "endNearTransition",
+    "durationFrames"
+  ],
+  "focalFarTransition": [
+    "beginFarTransition",
+    "endFarTransition",
+    "durationFrames"
+  ],
+  "focalNearBlurSize": [
+    "beginNearBlur",
+    "endNearBlur",
+    "durationFrames"
+  ],
+  "focalFarBlurSize": [
+    "beginFarBlur",
+    "endFarBlur",
+    "durationFrames"
+  ],
+  "createGlareEffect": [
+    "isAdditive"
+  ],
+  "removeGlareEffect": [
+    "glareIdType",
+    "glareId"
+  ],
+  "displayGlare": [
+    "glareId",
+    "visible",
+    "option"
+  ],
+  "setGlareColor": [
+    "GlareHandleType",
+    "GlareHandle",
+    "rType",
+    "r",
+    "gType",
+    "g",
+    "bType",
+    "b",
+    "aType",
+    "a"
+  ],
+  "setGlareScale": [
+    "xType",
+    "x",
+    "yType",
+    "y",
+    "zType",
+    "z"
+  ],
+  "setGlareOffset": [
+    "xType",
+    "x",
+    "yType",
+    "y",
+    "zType",
+    "z"
+  ],
+  "setLuminancePowerAndThreshold": [
+    "power",
+    "threshold",
+    "durationFrames"
+  ],
+  "setDiffusionLuminance": [
+    "beginLuminance",
+    "endLuminance",
+    "durationFrames"
+  ],
+  "setDiffusionThreshold": [
+    "beginThreshold",
+    "endThreshold",
+    "durationFrames"
+  ],
+  "resetSaturation": [
+    "on",
+    "frame"
+  ],
+  "resetDOF": [
+    "on",
+    "frame"
+  ],
+  "resetDiffusion": [
+    "on",
+    "frame"
+  ],
+  "createObjectWithArg": [
+    "actname",
+    "exPoint"
+  ],
+  "createObject": [
+    "actname",
+    "exPoint"
+  ],
+  "deleteParticleByName": [
+    "actname"
+  ],
+  "createParticle": [
+    "name",
+    "pos"
+  ],
+  "createParticleWithArg2": [
+    "name",
+    "pos"
+  ],
+  "linkParticle": [
+    "name"
+  ],
+  "linkPawnWithAnimation": [
+    "name",
+    "motionName"
+  ],
+  "linkObjectPushCollision": [
+    "type"
+  ],
+  "linkObjectAngle": [
+    "type"
+  ],
+  "linkObjPosition": [
+    "type"
+  ],
+  "linkObjectDirection": [
+    "type"
+  ],
+  "stopLinkObject": [
+    "type"
+  ],
+  "setLinkObjectDestroyOnStateChange": [
+    "type"
+  ],
+  "setLinkObjectDestroyOnDamage": [
+    "type"
+  ],
+  "linkObjectPositionCenter": [
+    "type"
+  ],
+  "linkObjectSize": [
+    "type"
+  ],
+  "linkObjectColor": [
+    "type"
+  ],
+  "linkModelPersOff": [],
+  "linkCommonPolyLine": [],
+  "randomAddSpeedSphere": [
+    "min",
+    "max"
+  ],
+  "linkParticleEx": [
+    "name",
+    "object"
+  ],
+  "linkObjectZ": [
+    "type"
+  ],
+  "linkObjectCollision": [
+    "type"
+  ],
+  "linkPolyLine": [],
+  "createBGParticle": [],
+  "createBGParticleArg": [],
+  "linkBGParticle": [
+    "name"
+  ],
+  "linkBGParticleArg": [
+    "name"
+  ],
+  "linkBGParticleEX": [],
+  "createBGObject": [],
+  "createBGObjectArg": [],
+  "linkCollisionObject": [
+    "name"
+  ],
+  "destructionCollision": [],
+  "updateSocketPosition": [
+    "enabled",
+    "updateMode"
+  ],
+  "createSocketLinkParticle": [
+    "name",
+    "posType",
+    "updateSocketPos"
+  ],
+  "deleteSocketLinkParticle": [],
+  "linkObjectMaterialSet": [
+    "type"
+  ],
+  "linkObjectCommonMaterialParam": [
+    "type"
+  ],
+  "LinkObjectAsanoLight": [
+    "lightSlot",
+    "objectName",
+    "socketName"
+  ],
+  "createParticleWithArg": [
+    "name",
+    "exPoint"
+  ],
+  "linkParticleWithArg": [
+    "name",
+    "exPoint"
+  ],
+  "DeleteNoLinkParticle": [],
+  "setPaletteSubID": [
+    "paletteIndex"
+  ],
+  "eventMessageToDelay": [
+    "textId",
+    "waitFrames",
+    "charaType"
+  ],
+  "eventMessageToDelayWithArg": [
+    "textId",
+    "waitFrames",
+    "charaType",
+    "argValue"
+  ],
+  "eventBgmRequest2": [
+    "bgmName"
+  ],
+  "enemyGrabSprite": [
+    "cellNum"
+  ],
+  "enemyExDamageSprite": [
+    "name"
+  ],
+  "setGripPosition": [
+    "exPoint",
+    "enemyPoint",
+    "flag"
+  ],
+  "spriteStopByLockWait": [
+    "value"
+  ],
+  "lockLinkPositionOff": [],
+  "lockEnemyDisplay": [
+    "enabled"
+  ],
+  "backThrowDirection": [],
+  "setSparkingBurstTime": [
+    "durationFrames"
+  ],
+  "screenPosition": [
+    "enabled"
+  ],
+  "displaySorbetHUD": [],
+  "SoundOption_MainSideOnly": [
+    "enabled"
+  ],
+  "optionVoiceLipSync": [
+    "enabled"
+  ],
+  "optionVoiceRandomChannel": [
+    "enabled"
+  ],
+  "priorityVoice": [
+    "name",
+    "pri"
+  ],
+  "optionVoicePriority": [
+    "pri"
+  ],
+  "setVoiceConditionVar": [
+    "voiceno",
+    "var"
+  ],
+  "setVoiceConditionHealth": [
+    "voiceno",
+    "var"
+  ],
+  "setVoiceConditionEnemyHealth": [
+    "voiceno",
+    "var"
+  ],
+  "setVoiceConditionChara": [
+    "voiceno",
+    "name"
+  ],
+  "setupVoice": [
+    "voiceName",
+    "voiceType",
+    "randomNum",
+    "playPercent"
+  ],
+  "clearSoundOptions": [],
+  "setVolume": [
+    "volumePercent"
+  ],
+  "setPitch": [
+    "pitchPercent"
+  ],
+  "setSoundCenter": [
+    "panCenter"
+  ],
+  "setVoiceChannel": [
+    "channelIndex"
+  ],
+  "smartDamageRandomVoiceLine": [
+    "name1",
+    "chance1",
+    "name2",
+    "chance2",
+    "name3",
+    "chance3",
+    "name4",
+    "chance4"
+  ],
+  "voiceToTeamMember": [],
+  "forceRandomDamageVoiceLine": [
+    "name1",
+    "chance1",
+    "name2",
+    "chance2",
+    "name3",
+    "chance3",
+    "name4",
+    "chance4"
+  ],
+  "cmnVoiceLine": [
+    "name"
+  ],
+  "cycleCmnSfx": [],
+  "cmnSfx": [
+    "name"
+  ],
+  "voiceLine": [
+    "name"
+  ],
+  "narratorVoiceLine": [
+    "name"
+  ],
+  "characterSfx": [
+    "name"
+  ],
+  "smartVoiceLine": [
+    "name"
+  ],
+  "deathVoice": [
+    "name"
+  ],
+  "randomVoiceLine": [
+    "name1",
+    "chance1",
+    "name2",
+    "chance2",
+    "name3",
+    "chance3",
+    "name4",
+    "chance4"
+  ],
+  "smartRandomVoiceLine": [
+    "name1",
+    "chance1",
+    "name2",
+    "chance2",
+    "name3",
+    "chance3",
+    "name4",
+    "chance4"
+  ],
+  "damageLevelVoiceLine": [
+    "damageLevel",
+    "probability255"
+  ],
+  "attackVoiceLine": [
+    "attackLevel",
+    "probability255"
+  ],
+  "voiceTestByMouthTable": [],
+  "smartVoiceLineEx": [
+    "name"
+  ],
+  "forceRandomVoice": [
+    "name1",
+    "chance1",
+    "name2",
+    "chance2",
+    "name3",
+    "chance3",
+    "name4",
+    "chance4"
+  ],
+  "forceRandomVoiceWeak": [
+    "name1",
+    "chance1",
+    "name2",
+    "chance2",
+    "name3",
+    "chance3",
+    "name4",
+    "chance4"
+  ],
+  "playCharLoopSfx": [],
+  "stopCharLoopSfx": [],
+  "attackVoiceGG": [
+    "name1",
+    "chance1"
+  ],
+  "commonVoiceTable": [
+    "voiceName",
+    "voiceName2"
+  ],
+  "tutorialVoice": [
+    "name"
+  ],
+  "commonBankSfx": [
+    "soundBank",
+    "name",
+    "volume"
+  ],
+  "privateBankSfx": [
+    "soundBank",
+    "name",
+    "volume"
+  ],
+  "stopBankSfx": [
+    "soundBank",
+    "time"
+  ],
+  "stopBankSfxAll": [
+    "soundBank",
+    "time"
+  ],
+  "commonBankSfxPitch": [
+    "soundBank",
+    "name",
+    "volume",
+    "pitch"
+  ],
+  "privateBankSePitch": [
+    "soundBank",
+    "name",
+    "volume",
+    "pitch"
+  ],
+  "commonSetSfx": [
+    "soundBank",
+    "name",
+    "volume"
+  ],
+  "privateSetSfx": [
+    "soundBank",
+    "name",
+    "volume"
+  ],
+  "commonSetSfxPitch": [
+    "soundBank",
+    "name",
+    "volume",
+    "pitch"
+  ],
+  "privateSetSfxPitch": [
+    "soundBank",
+    "name",
+    "volume",
+    "pitch"
+  ],
+  "forceDamageVoiceLine": [
+    "name"
+  ],
+  "commonSE": [
+    "name"
+  ],
+  "privateSE": [
+    "name"
+  ],
+  "randomVoiceLineTwoOptions": [
+    "name1",
+    "name2"
+  ],
+  "enableVoice": [
+    "enabled"
+  ],
+  "cmnFloorSfx": [],
+  "privateFloorSfx": [],
+  "fixAndGetVoicePattern": [
+    "name"
+  ],
+  "setupVoiceEx": [
+    "voiceName",
+    "voiceType",
+    "randomNum",
+    "playPercent",
+    "channelFlag",
+    "optionFlag"
+  ],
+  "SetFloorAttribute": [],
+  "SetFloorSfx": [],
+  "landingEffect": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "airTechEffect": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "dashStepEFfect": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "dashStartEffect": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "wallBounceEffect": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "dashStopEffect": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "walkStopEffect": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "landBreakEffect": [
+    "posType",
+    "useParticle",
+    "useSE",
+    "scale"
+  ],
+  "auraEffect": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "effectForDownLv1": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "effectForDownLv2": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "effectForDownLv3": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "brakeSfx": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "jumpSfx": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "superJumpSfx": [
+    "pos",
+    "useParticle",
+    "useSE"
+  ],
+  "clashParticleEffect": [
+    "name",
+    "pos",
+    "linkParticle"
+  ],
+  "StaticSoundVolume": [
+    "volumeType",
+    "volume"
+  ],
+  "StaticSoundAllClear": [],
+  "SetupVoice_IgnoreStatic": [
+    "voiceName"
+  ],
+  "initializeAttackCategoryByCurrent": [],
+  "initializeAttackCategory": [
+    "skillCategory",
+    "skillStance"
+  ],
+  "attackAllDefault": [],
+  "attackType": [
+    "type"
+  ],
+  "attackLevel": [
+    "level"
+  ],
+  "damage": [
+    "damage"
+  ],
+  "resetDamage": [],
+  "clashLevel": [
+    "level"
+  ],
+  "damageFace": [
+    "damageType",
+    "damage"
+  ],
+  "clashSevereCheck": [
+    "enabled"
+  ],
+  "atkCameraShake": [
+    "shakeType",
+    "durationFrames",
+    "magnitude",
+    "offsetX",
+    "offsetY"
+  ],
+  "attackSkillCategory": [
+    "category"
+  ],
+  "hitEffectStrike": [
+    "enabled"
+  ],
+  "hitEffectSlash": [
+    "enabled"
+  ],
+  "hitEffectFire": [
+    "enabled"
+  ],
+  "hitEffectElectric": [
+    "enabled"
+  ],
+  "hitEffectIce": [
+    "enabled"
+  ],
+  "hitEffectSpecial": [
+    "enabled"
+  ],
+  "hitEffectTsuki": [
+    "enabled"
+  ],
+  "hitEffectOnpa": [
+    "enabled"
+  ],
+  "hitEffectElectricDark": [
+    "enabled"
+  ],
+  "hitEffectBeamClash": [
+    "enabled"
+  ],
+  "ignoreClashSameLEvel": [
+    "ignored"
+  ],
+  "clashOnlyCommand": [
+    "enabled"
+  ],
+  "damageToRecovery": [
+    "enabled"
+  ],
+  "enemyUniqueEffectOff": [],
+  "disablePunish": [
+    "disabled"
+  ],
+  "atkRedutionAttributeEffect": [
+    "enabled"
+  ],
+  "atkEnemyHitSuperArmor": [
+    "enabled"
+  ],
+  "atkEnemyHitSuperArmorDamageRate": [
+    "damageRate"
+  ],
+  "atkEnemyHitSuperArmorHitstop": [
+    "attackerHitstop",
+    "defenderHitstop"
+  ],
+  "hitEffectElectricBlue": [
+    "blue"
+  ],
+  "hitAirPushbackX": [
+    "pushbackX"
+  ],
+  "resetHitAirPushbackX": [],
+  "counterhitAirPushbackX": [
+    "airPushbackXType",
+    "airPushbackX"
+  ],
+  "resetCounterHitAirPushbackX": [],
+  "hitVectorAngle": [
+    "angleType",
+    "angle"
+  ],
+  "hitVectorAngleCounter": [
+    "countType",
+    "count"
+  ],
+  "hitAirPushbackXOverTime": [
+    "per",
+    "start",
+    "end"
+  ],
+  "counterHitAirPushbackXOverTime": [
+    "per",
+    "start",
+    "end"
+  ],
+  "considerHitAirPushbackX": [
+    "per"
+  ],
+  "sameAttackNum": [
+    "sameAttackGroup",
+    "maxSameMoveCount"
+  ],
+  "sameAttackAddGravity": [
+    "gravityType",
+    "gravity"
+  ],
+  "preGuardRange": [
+    "rangeDistance"
+  ],
+  "hitAirPushbackY": [
+    "pushbackY"
+  ],
+  "resetHitAirPushbackY": [],
+  "counterhitAirPushbackY": [
+    "count"
+  ],
+  "resetCounterHitAirPushbackY": [],
+  "hitAirPushbackYOverTime": [
+    "per",
+    "start",
+    "end"
+  ],
+  "counterHitAirPushbackYOverTime": [
+    "per",
+    "start",
+    "end"
+  ],
+  "considerHitAirPushbackY": [
+    "per"
+  ],
+  "noExtraGravity": [
+    "enabled"
+  ],
+  "preGuardRangeY": [
+    "topDistance",
+    "bottomDistance"
+  ],
+  "hitGravity": [
+    "gravity"
+  ],
+  "resetHitGravity": [],
+  "counterhitGravity": [
+    "count"
+  ],
+  "resetCounterHitGravity": [],
+  "guardGravity": [
+    "gravity"
+  ],
+  "hitGravityOverTime": [
+    "gravity",
+    "startFrame",
+    "endFrame"
+  ],
+  "counterHitGravityOverTime": [
+    "gravity",
+    "startFrame",
+    "endFrame"
+  ],
+  "airGuardPushbackX": [
+    "pushbackX"
+  ],
+  "airGuardPushbackY": [
+    "pushbackY"
+  ],
+  "forceWallBreak": [
+    "enabled"
+  ],
+  "resetWallBounceParams": [
+    "value"
+  ],
+  "wallBounceXVelocityPercent": [
+    "percent"
+  ],
+  "resetWallBounceXVelocityPercent": [],
+  "counterHitWallBounceXVelocityPercent": [
+    "count"
+  ],
+  "resetCounterHitWallBounceXVelocityPercent": [],
+  "wallBounceGravity": [
+    "gravity"
+  ],
+  "counterHitWallBounceGravity": [
+    "count"
+  ],
+  "wallBounceUntechTime": [
+    "durationFrames"
+  ],
+  "counterHitWallBounceUntechTime": [
+    "count"
+  ],
+  "wallBounceUntechTimeAddition": [
+    "durationFrames"
+  ],
+  "counterHitWallBounceUntechTimeAddition": [
+    "count"
+  ],
+  "groundBounceYVelocityPercent": [
+    "percent"
+  ],
+  "resetGroundBounceYVelocityPercent": [],
+  "counterHitGroundBounceYVelocityPercent": [
+    "count"
+  ],
+  "resetCounterHitGroundBounceYVelocityPercent": [],
+  "groundBounceYVelocity": [
+    "velocityY"
+  ],
+  "resetGroundBounceYVelocity": [],
+  "groundBounceGravity": [
+    "gravity"
+  ],
+  "counterHitGroundBounceGravity": [
+    "count"
+  ],
+  "groundBounceUntechTime": [
+    "durationFrames"
+  ],
+  "counterHitGroundBounceUntechTime": [
+    "count"
+  ],
+  "groundBounceUntechTimeAddition": [
+    "durationFrames"
+  ],
+  "counterHitGroundBounceUntechTimeAddition": [
+    "count"
+  ],
+  "groundBounceXVelocity": [
+    "velocityX"
+  ],
+  "resetGroundBounceXVelocity": [],
+  "hitstunAmount": [
+    "durationFrames"
+  ],
+  "resetHitstunAmount": [],
+  "counterHitstunAmount": [
+    "count"
+  ],
+  "resetCounterHitstunAmount": [],
+  "untechAmount": [
+    "durationFrames"
+  ],
+  "resetUntechAmount": [],
+  "counterUntechAmount": [
+    "count"
+  ],
+  "resetCounterUntechAmount": [],
+  "wallBounceXVelocity": [
+    "velocityX"
+  ],
+  "resetWallBounceXVelocity": [],
+  "wallBounceYVelocity": [
+    "velocityY"
+  ],
+  "resetWallBounceYVelocity": [],
+  "wallBounceCount": [
+    "count"
+  ],
+  "resetWallBounceCount": [],
+  "counterHitWallBounceCount": [
+    "count"
+  ],
+  "resetCounterHitWallBounceCount": [],
+  "wallBounceNextAction": [
+    "identifier"
+  ],
+  "wallBounceYVelocityPercent": [
+    "percent"
+  ],
+  "resetWallBounceYVelocityPercent": [],
+  "counterHitWallBounceYVelocityPercent": [
+    "count"
+  ],
+  "resetCounterHitWallBounceYVelocityPercent": [],
+  "groundBounceCount": [
+    "count"
+  ],
+  "resetGroundBounceCount": [],
+  "counterHitGroundBounceCount": [
+    "count"
+  ],
+  "resetCounterHitGroundBounceCount": [],
+  "groundBounceNextAction": [
+    "identifier"
+  ],
+  "groundBounceXVelocityPercent": [
+    "percent"
+  ],
+  "resetGroundBounceXVelocityPercent": [],
+  "counterHitGroundBounceXVelocityPercent": [
+    "count"
+  ],
+  "resetCounterHitGroundBounceXVelocityPercent": [],
+  "knockdownDuration": [
+    "durationFrames"
+  ],
+  "resetKnockdownDuration": [],
+  "counterHitKnockdownDuration": [
+    "count"
+  ],
+  "resetCounterHitKnockdownDuration": [],
+  "wallBounceDownOnly": [
+    "downOnly"
+  ],
+  "counterHitWallBounceDownOnly": [
+    "downOnly"
+  ],
+  "groundHitEffect": [
+    "hitAction"
+  ],
+  "resetGroundHitEffect": [],
+  "groundCounterHitEffect": [
+    "hitAction"
+  ],
+  "resetGroundCounterHitEffect": [],
+  "airHitEffect": [
+    "hitAction"
+  ],
+  "resetAirHitEffect": [],
+  "airCounterHitEffect": [
+    "hitAction"
+  ],
+  "resetAirCounterHitEffect": [],
+  "wallstickDuration": [
+    "durationFrames"
+  ],
+  "resetWallstickDuration": [],
+  "counterHitWallstickDuration": [
+    "count"
+  ],
+  "resetCounterHitWallstickDuration": [],
+  "wallBounceInCornerOnly": [
+    "enabled"
+  ],
+  "resetWallBounceInCornerOnly": [],
+  "counterhitWallBounceInCornerOnly": [
+    "enabled"
+  ],
+  "resetCounterHitWallBounceInCornerOnly": [],
+  "rollCount": [
+    "count"
+  ],
+  "resetNoRollLimitPerCombo": [],
+  "counterNoRollLimitPerCombo": [
+    "count"
+  ],
+  "resetCounterNoRollLimitPerCombo": [],
+  "damageRecoverRate": [
+    "percent"
+  ],
+  "attackEasyGuard": [
+    "enabled"
+  ],
+  "attackRateHit": [
+    "attackRatePercent",
+    "comparisonOp",
+    "forceOverwrite"
+  ],
+  "tensionRateHit": [
+    "tensionRatePercent",
+    "comparisonOp",
+    "forceOverwrite"
+  ],
+  "attackPositiveBonus": [
+    "enabled"
+  ],
+  "atkFrozen": [
+    "freezeType",
+    "freezeFrames"
+  ],
+  "frozenTime": [
+    "durationFrames"
+  ],
+  "counterHitFrozenTime": [
+    "frames"
+  ],
+  "hitSoftKnockdown": [
+    "enabled"
+  ],
+  "counterHitSoftKnockdown": [
+    "enabled"
+  ],
+  "floatHead": [
+    "enabled"
+  ],
+  "floatBody": [
+    "enabled"
+  ],
+  "standOnlyHitLow": [
+    "enabled"
+  ],
+  "fuwafuwa": [
+    "enabled"
+  ],
+  "counterHitFuwafuwa": [
+    "enabled"
+  ],
+  "blowoff": [
+    "knockbackForce"
+  ],
+  "counterHitBlowoff": [
+    "knockbackForce"
+  ],
+  "guardLandingAction": [
+    "enabled"
+  ],
+  "slowHitstop": [
+    "self",
+    "enemy"
+  ],
+  "attackNoShakeXByAttackAction": [
+    "enabled"
+  ],
+  "attackNoCameraShakeLockAttackAction": [
+    "enabled"
+  ],
+  "rollDuration": [
+    "durationFrames"
+  ],
+  "resetRollDuration": [],
+  "counterHitRollDuration": [
+    "count"
+  ],
+  "resetCounterHitRollDuration": [],
+  "wallBounceWaitTime": [
+    "durationFrames"
+  ],
+  "resetWallBounceWaitTime": [],
+  "counterWallBounceWaitTime": [
+    "count"
+  ],
+  "resetCounterWallBounceWaitTime": [],
+  "slideDownTime": [
+    "durationFrames"
+  ],
+  "resetSlideDownTime": [],
+  "counterSlideDownTime": [
+    "count"
+  ],
+  "resetCounterSlideDownTime": [],
+  "atkHitOtg": [
+    "enabled"
+  ],
+  "atkHitOtgAvailable": [
+    "enabled"
+  ],
+  "disableWallBreak": [
+    "disabled"
+  ],
+  "counterDisableWallBreak": [
+    "enabled"
+  ],
+  "wallDamage": [
+    "damage"
+  ],
+  "resetWallDamage": [
+    "resetMode"
+  ],
+  "counterWallDamage": [
+    "count"
+  ],
+  "resetCounterWallDamage": [
+    "resetMode"
+  ],
+  "wallBlowoffType": [
+    "wsbBlowoffType"
+  ],
+  "counterWallBlowoffType": [
+    "wsbBlowoffType"
+  ],
+  "wallBreakLimitTime": [
+    "durationFrames"
+  ],
+  "counterWallBreakLimitTime": [
+    "count"
+  ],
+  "wallBreakDamageNoUpdate": [
+    "enabled"
+  ],
+  "atkSystemSkill01": [
+    "enabled"
+  ],
+  "damagePercent": [
+    "percent"
+  ],
+  "setGuardCrushDuration": [
+    "guardCrushAmount"
+  ],
+  "disableExtraRiscConsume": [
+    "disabled"
+  ],
+  "bomberRate": [
+    "percent"
+  ],
+  "counterBomberRate": [
+    "count"
+  ],
+  "hitRedRomanCancelTime": [
+    "durationFrames"
+  ],
+  "counterHitRedRomanCancelTime": [
+    "count"
+  ],
+  "hitStop": [
+    "durationFrames"
+  ],
+  "enemyHitstopAddition": [
+    "hitstopLevel",
+    "extraFrames",
+    "applyFlags"
+  ],
+  "attackLockWaitTime": [
+    "durationFrames"
+  ],
+  "initialComboScaleCount": [
+    "damageActionCountType",
+    "damageActionCount"
+  ],
+  "forcedComboScaleCount": [
+    "count"
+  ],
+  "ignorePushbackYScaling": [
+    "ignored"
+  ],
+  "ignorePushbackXScaling": [
+    "ignored"
+  ],
+  "pushbackYPerComboScaleCount": [
+    "count"
+  ],
+  "pushbackXPerComboScaleCount": [
+    "count"
+  ],
+  "forceNextComboScale": [
+    "initialProration",
+    "comboProration",
+    "minRate",
+    "flags"
+  ],
+  "hitPositionTypeGuard": [
+    "hitPositionType",
+    "offsetX",
+    "offsetY"
+  ],
+  "appendCollisionEx": [
+    "isAttackCollision",
+    "offsetXType",
+    "offsetX",
+    "offsetYType",
+    "offsetY",
+    "widthType",
+    "width",
+    "heightType",
+    "height"
+  ],
+  "noStaggerUi": [
+    "enabled"
+  ],
+  "armorBreak": [
+    "enabled"
+  ],
+  "attackCollisionForceExpand": [
+    "enabled"
+  ],
+  "canGrab": [
+    "enabled"
+  ],
+  "attackNoHitLoseBalance": [
+    "enabled"
+  ],
+  "burst": [
+    "enabled"
+  ],
+  "blueBurst": [
+    "enabled"
+  ],
+  "blockstunAmount": [
+    "durationFrames"
+  ],
+  "airBlockstunAddition": [
+    "durationFrames"
+  ],
+  "dustEndLockParamClear": [
+    "clearFlagType",
+    "clearFlag"
+  ],
+  "faultlessDefenseMinimumPushback": [
+    "pushback"
+  ],
+  "attackRange": [
+    "minX",
+    "minY",
+    "maxX",
+    "maxY"
+  ],
+  "setProjectileDurability": [
+    "clashDurability"
+  ],
+  "recoverySubObject": [
+    "value"
+  ],
+  "finishStopTime": [
+    "durationFrames"
+  ],
+  "counterFinishStopTime": [
+    "count"
+  ],
+  "slashUiTime": [
+    "durationFrames"
+  ],
+  "counterSlashUiTime": [
+    "count"
+  ],
+  "guardCrushPushback": [
+    "guardCrushAmount"
+  ],
+  "wallPushback": [
+    "pushback"
+  ],
+  "angleGuardForce": [
+    "angle"
+  ],
+  "counterHitType": [
+    "chType"
+  ],
+  "counterHitProcess": [
+    "chProcess"
+  ],
+  "ignoreBurst": [
+    "ignored"
+  ],
+  "onlyHitGrounded": [
+    "enabled"
+  ],
+  "onlyHitAirborne": [
+    "enabled"
+  ],
+  "attackLockAction": [
+    "actname"
+  ],
+  "canGrabDuringHitstun": [
+    "enabled"
+  ],
+  "guardEffectEconomy": [
+    "enabled"
+  ],
+  "damageEffect": [
+    "pos",
+    "name"
+  ],
+  "guardEffect": [
+    "pos",
+    "name"
+  ],
+  "damageToFaultlessDefense": [
+    "damage"
+  ],
+  "throwRange": [
+    "grabRange"
+  ],
+  "attackEffectLimit": [
+    "value"
+  ],
+  "attackFrontDirection": [
+    "attackDirection"
+  ],
+  "attackEffectScale": [
+    "scaleFactor"
+  ],
+  "attackComboForceHitEx": [
+    "enabled"
+  ],
+  "guardCrush": [
+    "guardCrushAmount"
+  ],
+  "whiffCrouch": [
+    "enabled"
+  ],
+  "attackIgnoreOutPower": [
+    "enabled"
+  ],
+  "attackIgnoreCaution": [
+    "enabled"
+  ],
+  "killType": [
+    "killType"
+  ],
+  "knockdownOnLandHitOnly": [
+    "enabled"
+  ],
+  "onlyHitPlayer": [
+    "enabled"
+  ],
+  "attackPushboxOff": [
+    "enabled"
+  ],
+  "attackShutUpDanmatsuma": [
+    "enabled"
+  ],
+  "nextHitActionName": [
+    "actname"
+  ],
+  "attackNoHitNotKillCombo": [
+    "enabled"
+  ],
+  "attackFinishBackground": [
+    "enabled"
+  ],
+  "attackHitPositionType": [
+    "pos",
+    "x",
+    "y"
+  ],
+  "attackBoundKeepGravity": [
+    "enabled"
+  ],
+  "attackExHitParam": [
+    "addValue",
+    "minValue",
+    "maxValue",
+    "flags",
+    "targetObject",
+    "destinationVar"
+  ],
+  "poison": [
+    "poisonParamType",
+    "poisonParam"
+  ],
+  "throwRejectType": [
+    "value"
+  ],
+  "ignoreProration": [
+    "ignored"
+  ],
+  "hitMainPlayerOnly": [
+    "enabled"
+  ],
+  "attackKeepOutPower": [
+    "enabled"
+  ],
+  "attackShutUp": [
+    "enabled"
+  ],
+  "whiffIfCombo": [
+    "enabled"
+  ],
+  "whiffIfBlock": [
+    "enabled"
+  ],
+  "attackEnemySpriteFix": [
+    "enabled"
+  ],
+  "attackNoRecover": [
+    "enabled"
+  ],
+  "attackThroughArmor": [
+    "enabled"
+  ],
+  "nextHitInstantKillOnly": [
+    "enabled"
+  ],
+  "whiffOtg": [
+    "enabled"
+  ],
+  "fatalCounter": [
+    "enabled"
+  ],
+  "hitBothMainPlayerOnly": [
+    "enabled"
+  ],
+  "hitTargetPlayerOnly": [
+    "enabled"
+  ],
+  "minimumDamagePercent": [
+    "percent"
+  ],
+  "prorationTypeHistory": [
+    "enabled"
+  ],
+  "wallBounceFix": [
+    "enabled"
+  ],
+  "airNokezori": [
+    "enabled"
+  ],
+  "allHitsCounter": [
+    "enabled"
+  ],
+  "damageSpriteEx": [
+    "name"
+  ],
+  "setProration": [
+    "prorationPercent"
+  ],
+  "setForcedProration": [
+    "prorationPercent"
+  ],
+  "attackDirectionReverse": [
+    "enabled"
+  ],
+  "riscProration": [
+    "prorationPercent"
+  ],
+  "stunValue": [
+    "stunAmount"
+  ],
+  "attackHorizontal": [
+    "enabled"
+  ],
+  "guardType": [
+    "guard"
+  ],
+  "isAirUnblockable": [
+    "enabled"
+  ],
+  "noHitThrowResist": [
+    "enabled"
+  ],
+  "throwSprite": [
+    "name"
+  ],
+  "pushbackX": [
+    "pushbackX"
+  ],
+  "pushbackXForHit": [
+    "pushbackX"
+  ],
+  "crouchHitstunAddition": [
+    "durationFrames"
+  ],
+  "airHitstunFromLandAddition": [
+    "durationFrames"
+  ],
+  "autoParam": [
+    "enabled"
+  ],
+  "easyClash": [
+    "enabled"
+  ],
+  "atkAngle": [
+    "angle"
+  ],
+  "staggerDuration": [
+    "durationFrames"
+  ],
+  "shortHitstop": [
+    "enabled"
+  ],
+  "disableHitstop": [
+    "disabled"
+  ],
+  "disableHitstopForSelf": [
+    "disabled"
+  ],
+  "dustWallBounce": [
+    "enabled"
+  ],
+  "dustWallBounce1": [
+    "enabled"
+  ],
+  "deadAngle": [
+    "enabled"
+  ],
+  "ignoreInvuln": [
+    "ignored"
+  ],
+  "tensionGainOnConnect": [
+    "tensionDelta"
+  ],
+  "hitSoundEffect": [
+    "name"
+  ],
+  "guardSoundEffect": [
+    "name"
+  ],
+  "throwLockExecute": [
+    "enabled"
+  ],
+  "attackLevelForGuard": [
+    "attackLevel"
+  ],
+  "riscGain": [
+    "riscAmount"
+  ],
+  "riscConsume": [
+    "riscAmount"
+  ],
+  "riscConsumeStarter": [
+    "riscAmount"
+  ],
+  "riscConsumeOnce": [
+    "riscAmount"
+  ],
+  "noScalingAll": [
+    "enabled"
+  ],
+  "noGravityScaling": [
+    "enabled"
+  ],
+  "noHitstunScaling": [
+    "enabled"
+  ],
+  "noPushbackScaling": [
+    "enabled"
+  ],
+  "ignoreOtg": [
+    "ignored"
+  ],
+  "noDustScaling": [
+    "enabled"
+  ],
+  "noDamageScaling": [
+    "enabled"
+  ],
+  "hitOtg": [
+    "enabled"
+  ],
+  "setComboPushbackLevel": [
+    "pushback"
+  ],
+  "attackKezuri": [
+    "value"
+  ],
+  "attackReflect": [
+    "enabled"
+  ],
+  "attackLockKeep": [
+    "enabled"
+  ],
+  "attackBallMof": [
+    "enabled"
+  ],
+  "attackBallMofFirst": [
+    "enabled"
+  ],
+  "displayHitSparks": [
+    "enabled"
+  ],
+  "prorationTandan": [
+    "enabled"
+  ],
+  "unburstableTime": [
+    "durationFrames"
+  ],
+  "invulnTime": [
+    "durationFrames"
+  ],
+  "dustInvulnTime": [
+    "durationFrames"
+  ],
+  "noEnemyHitstop": [
+    "enabled"
+  ],
+  "hitCommonSfxAppend": [
+    "name"
+  ],
+  "damageSprite": [
+    "dmgCell"
+  ],
+  "noFinishStop": [
+    "enabled"
+  ],
+  "noFinishCamera": [
+    "enabled"
+  ],
+  "clashOnly": [
+    "enabled"
+  ],
+  "projectileHitstopClash": [
+    "enabled"
+  ],
+  "attackMultiHit": [
+    "enabled"
+  ],
+  "noStaggerRecovery": [
+    "enabled"
+  ],
+  "lifeStealPercent": [
+    "per"
+  ],
+  "dontAddComboCount": [
+    "enabled"
+  ],
+  "strikeOrThrow": [
+    "enabled"
+  ],
+  "exDamageType": [
+    "enabled"
+  ],
+  "enemyDamageInvulnForceAndNoRomanCancel": [
+    "enabled"
+  ],
+  "hellfireIgnoreDemo": [
+    "enabled"
+  ],
+  "momItem": [
+    "enabled"
+  ],
+  "blitzBreak": [
+    "enabled"
+  ],
+  "hellfire": [
+    "enabled"
+  ],
+  "missionName": [
+    "name"
+  ],
+  "doubleSlashEffectBugFix": [
+    "enabled"
+  ],
+  "enableGuardCrush": [
+    "enabled"
+  ],
+  "wallStickKudariOk": [
+    "enabled"
+  ],
+  "hitAirPushbackXGensui": [
+    "pushbackX"
+  ],
+  "nagenuke": [
+    "enabled"
+  ],
+  "dustAttack": [
+    "enabled"
+  ],
+  "superDustAttack": [
+    "enabled"
+  ],
+  "chijoutuujounageTsukami": [
+    "enabled"
+  ],
+  "kuuchuutuujounageTsukami": [
+    "enabled"
+  ],
+  "chijoutuujounageTsukamiExecute": [
+    "enabled"
+  ],
+  "kuuchuutuujounageTsukamiExecute": [
+    "enabled"
+  ],
+  "burstUltimate": [
+    "enabled"
+  ],
+  "neoBlitz": [
+    "enabled"
+  ],
+  "yogore": [
+    "enabled"
+  ],
+  "atkBlitzHajiki": [
+    "enabled"
+  ],
+  "appendCollision": [
+    "collisionFlag",
+    "minX",
+    "maxX",
+    "minY",
+    "minY2"
+  ],
+  "zReversal": [
+    "enabled"
+  ],
+  "projectileIignoreZReversal": [
+    "enabled"
+  ],
+  "magnetism": [
+    "on",
+    "pos",
+    "power"
+  ],
+  "magnetismX": [
+    "enable",
+    "offset",
+    "power",
+    "hitRate",
+    "guardRate"
+  ],
+  "magnetismY": [
+    "enable",
+    "offset",
+    "power",
+    "hitRate",
+    "guardRate"
+  ],
+  "groundTech": [
+    "enabled"
+  ],
+  "dragonRushClashEnd": [],
+  "hitCountDouble": [
+    "enabled"
+  ],
+  "headAttackAttribute": [
+    "enabled"
+  ],
+  "additionalHitCount": [
+    "extraHits"
+  ],
+  "hitCommonBankSfx": [
+    "soundbank",
+    "name",
+    "volume"
+  ],
+  "guardCommonBankSfx": [
+    "soundbank",
+    "name",
+    "volume"
+  ],
+  "hitCommonSetSfx": [
+    "soundbank",
+    "name",
+    "volume"
+  ],
+  "guardCommonSetSfx": [
+    "soundbank",
+    "name",
+    "volume"
+  ],
+  "dragonRushClashFrame": [
+    "value"
+  ],
+  "destructiveFinish": [
+    "enabled"
+  ],
+  "destructiveFinishExplode": [
+    "explodeFlag",
+    "delayFrames"
+  ],
+  "destructiveFinishBeam": [
+    "beamFlag",
+    "durationFrames"
+  ],
+  "attackSnapback": [
+    "enabled"
+  ],
+  "throwHitReaction": [
+    "enabled"
+  ],
+  "hitCommonSfxReset": [
+    "name"
+  ],
+  "chipDamagePercent": [
+    "per"
+  ],
+  "hitTensionPenalty": [
+    "tensionDelta"
+  ],
+  "hitOncePerCombo": [
+    "enabled"
+  ],
+  "noTensionSelfDamage": [
+    "enabled"
+  ],
+  "atkMagnetismXActPosBase": [
+    "enable",
+    "pos",
+    "offset",
+    "power",
+    "hitRate",
+    "guardRate"
+  ],
+  "atkMagnetismYActPosBase": [
+    "enable",
+    "pos",
+    "offset",
+    "power",
+    "hitRate",
+    "guardRate"
+  ],
+  "hitOnceInComboTeam": [
+    "enabled"
+  ],
+  "airPushback": [
+    "pushback"
+  ],
+  "guardCommonSfxAppend": [
+    "name"
+  ],
+  "walkFSpeed": [
+    "speed"
+  ],
+  "walkBSpeed": [
+    "speed"
+  ],
+  "initDashFSpeed": [
+    "speed"
+  ],
+  "bDashXSpeed": [
+    "speed"
+  ],
+  "bDashYSpeed": [
+    "speed"
+  ],
+  "bDashGravity": [
+    "gravity"
+  ],
+  "forwardJumpDistance": [
+    "distance"
+  ],
+  "backwardJumpDistance": [
+    "distance"
+  ],
+  "jumpHeight": [
+    "scaleFactor"
+  ],
+  "initGravity": [
+    "gravity"
+  ],
+  "forwardSuperJumpDistance": [
+    "distance"
+  ],
+  "backwardSuperJumpDistance": [
+    "distance"
+  ],
+  "superJumpHeight": [
+    "scaleFactor"
+  ],
+  "superJumpGravity": [
+    "gravity"
+  ],
+  "fDashAccelSpeed": [
+    "speed"
+  ],
+  "fDashFriction": [
+    "speed"
+  ],
+  "initHomingJumpMaxYSpeed": [
+    "speed"
+  ],
+  "initHomingJumpMaxXSpeed": [
+    "speed"
+  ],
+  "initHomingJumpXReduce": [
+    "red"
+  ],
+  "initHomingJumpYOffset": [
+    "value"
+  ],
+  "airDashMinimumHeight": [
+    "scaleFactor"
+  ],
+  "airFDashTime": [
+    "durationFrames"
+  ],
+  "airBDashTime": [
+    "durationFrames"
+  ],
+  "stunResistance": [
+    "stunLimit"
+  ],
+  "defence": [
+    "defenseDelta"
+  ],
+  "guts": [
+    "gutsRating"
+  ],
+  "critical": [
+    "value"
+  ],
+  "damageWeight": [
+    "weightClass"
+  ],
+  "airDashCount": [
+    "count"
+  ],
+  "doubleJumpCount": [
+    "count"
+  ],
+  "airFDashNoAttackTime": [
+    "durationFrames"
+  ],
+  "airBDashNoAttackTime": [
+    "durationFrames"
+  ],
+  "forwardWalkTension": [
+    "tensionDelta"
+  ],
+  "forwardJumpTension": [
+    "tensionDelta"
+  ],
+  "forwardDashTension": [
+    "tensionDelta"
+  ],
+  "airFDashTension": [
+    "tensionDelta"
+  ],
+  "guardBalanceDefence": [
+    "defenseDelta"
+  ],
+  "guardBalanceTension": [
+    "tensionDelta"
+  ],
+  "instantBlockTension": [
+    "tensionDelta"
+  ],
+  "airdashFSpeed": [
+    "speed"
+  ],
+  "airDashBackVelocity": [
+    "velocityY"
+  ],
+  "pushboxWidthStand": [
+    "width"
+  ],
+  "pushboxHeightStand": [
+    "scaleFactor"
+  ],
+  "pushboxWidthCrouch": [
+    "width"
+  ],
+  "pushboxHeightCrouch": [
+    "scaleFactor"
+  ],
+  "pushboxWidthAir": [
+    "width"
+  ],
+  "pushboxHeightAir": [
+    "scaleFactor"
+  ],
+  "pushboxHeightLowAir": [
+    "scaleFactor"
+  ],
+  "closeSlashRange": [
+    "rangeDistance"
+  ],
+  "initJumpMotionFrame": [
+    "upFrames",
+    "peakFrames",
+    "fallFrames",
+    "landingFrames",
+    "option4",
+    "option5"
+  ],
+  "shoesType": [
+    "shoesType"
+  ],
+  "health": [
+    "hpAmount"
+  ],
+  "charaName": [
+    "name"
+  ],
+  "negativeAnti": [
+    "value"
+  ],
+  "extendPushboxX": [
+    "value"
+  ],
+  "forceNormalDemoAction": [
+    "enabled"
+  ],
+  "privateFlag": [
+    "value"
+  ],
+  "homingJumpYOffsetRED": [
+    "red"
+  ],
+  "airControlSpeedForwardX": [
+    "speed"
+  ],
+  "airControlSpeedBackwardX": [
+    "speed"
+  ],
+  "airControlSpeedUpY": [
+    "speed"
+  ],
+  "airControlSpeedDownY": [
+    "speed"
+  ],
+  "airBDashYSpeed": [
+    "speed"
+  ],
+  "airBDashYGravity": [
+    "gravity"
+  ],
+  "cooldownTimeAssist": [
+    "durationFrames"
+  ],
+  "cooldownProrationTime": [
+    "prorationPercent"
+  ],
+  "cooldowinTimeSwitch": [
+    "durationFrames"
+  ],
+  "cooldownTimeDhc": [
+    "durationFrames"
+  ],
+  "cooldownTimeGuardCancel": [
+    "durationFrames"
+  ],
+  "cooldownTimeSnapback": [
+    "durationFrames"
+  ],
+  "recoverHealth": [
+    "hpAmount"
+  ],
+  "auraEffectCharge": [
+    "particleName",
+    "offsetX",
+    "offsetY",
+    "offsetZ",
+    "socketName",
+    "scaleX",
+    "scaleY",
+    "scaleZ"
+  ],
+  "auraEffectSuperDash": [
+    "particleName",
+    "offsetX",
+    "offsetY",
+    "offsetZ",
+    "socketName",
+    "scaleX",
+    "scaleY",
+    "scaleZ"
+  ],
+  "auraEffectSuperDashEnd": [],
+  "auraEffectSuperDashStart": [],
+  "auraEffectDragonRush": [
+    "identifier",
+    "identifier2"
+  ],
+  "initCharacterSize": [
+    "physique"
+  ],
+  "faultlessDefenseGuardStop": [
+    "fdGuardStopType",
+    "fdGuardStopFrames"
+  ],
+  "faultlessDefenseGuardTension": [
+    "lv1Cost",
+    "lv2Cost",
+    "lv3Cost",
+    "lv4Cost",
+    "lv5Cost",
+    "projectileMult"
+  ],
+  "setFDConstantMeterDrain": [
+    "groundDrain",
+    "airDrain"
+  ],
+  "faultlessDefensePushback": [
+    "pushbackXPercent",
+    "pushbackYPercent",
+    "gravityPercent"
+  ],
+  "maxAirControlSpeedForwardX": [
+    "speed"
+  ],
+  "maxAirControlSpeedBackX": [
+    "speed"
+  ],
+  "charAttributeType": [
+    "attrType"
+  ],
+  "weight": [
+    "weightClass"
+  ],
+  "jumpLandingStiffFrame": [
+    "value"
+  ],
+  "innerCooldownTime": [
+    "durationFrames"
+  ],
+  "cpuGuardLevelBonus": [
+    "guardBonusType",
+    "guardBonus"
+  ],
+  "cpuWeakenRate": [
+    "percent"
+  ],
+  "cpuTokuiKyori": [
+    "value"
+  ],
+  "cpuTokuiKyoriKodawari": [
+    "value"
+  ],
+  "changeWeight": [
+    "weightClass"
+  ],
+  "resetWeightDefault": [],
+  "landStunDecreaseTime": [
+    "durationFrames"
+  ],
+  "airStunDecreaseTime": [
+    "durationFrames"
+  ],
+  "tensionBalanceFront": [
+    "step0",
+    "step1",
+    "step2",
+    "step3"
+  ],
+  "tensionBalanceBack": [
+    "step0",
+    "step1",
+    "step2",
+    "step3"
+  ],
+  "tensionBalanceAtkHit": [
+    "lv1Gain",
+    "lv2Gain",
+    "lv3Gain",
+    "lv4Gain",
+    "lv5Gain",
+    "onGuardPercent"
+  ],
+  "tensionBalanceGuard": [
+    "lv1Gain",
+    "lv2Gain",
+    "lv3Gain",
+    "lv4Gain",
+    "lv5Gain"
+  ],
+  "tensionBalanceJustGuard": [
+    "lv1Gain",
+    "lv2Gain",
+    "lv3Gain",
+    "lv4Gain",
+    "lv5Gain"
+  ],
+  "negativePenaltyNoAction": [
+    "threshold0",
+    "threshold1",
+    "penalty0",
+    "penalty1"
+  ],
+  "negativePenaltyTouchingWall": [
+    "threshold0",
+    "threshold1",
+    "penalty0",
+    "penalty1"
+  ],
+  "tensionBalanceMagnify": [
+    "tier1Rate",
+    "tier2Rate",
+    "tier3Rate",
+    "tier4Rate",
+    "tier5Rate",
+    "tier6Rate",
+    "tier7Rate",
+    "tier8Rate",
+    "tier9Rate",
+    "tier10Rate"
+  ],
+  "negativePenaltyMagnify": [
+    "tier1Rate",
+    "tier2Rate",
+    "tier3Rate",
+    "tier4Rate",
+    "tier5Rate",
+    "tier6Rate",
+    "tier7Rate",
+    "tier8Rate",
+    "tier9Rate",
+    "tier10Rate"
+  ],
+  "distanceThreshold": [
+    "nearDistance",
+    "farDistance"
+  ],
+  "tensionBalanceDistanceMagnify": [
+    "nearRate",
+    "midRate",
+    "farRate"
+  ],
+  "negativePenaltyDistanceMagnify": [
+    "nearRate",
+    "midRate",
+    "farRate"
+  ],
+  "negativePenaltyBack": [
+    "step0",
+    "step1",
+    "step2",
+    "step3"
+  ],
+  "tensionBalanceNegativeExec": [
+    "triggerThreshold",
+    "penaltyAmount"
+  ],
+  "positiveBonusSetting": [
+    "bonusThreshold",
+    "bonusDuration"
+  ],
+  "negativePenaltySetting": [
+    "warningTime",
+    "penaltyDuration",
+    "decayRate",
+    "flags"
+  ],
+  "guardTension": [
+    "lv1Guard",
+    "lv2Guard",
+    "lv3Guard",
+    "lv4Guard",
+    "lv5Guard"
+  ],
+  "attackMissionDrawName": [
+    "name"
+  ],
+  "setDamageSprite": [
+    "damageCell",
+    "name"
+  ],
+  "resetCommonActionMark": [],
+  "setExtendCollision": [
+    "tagName",
+    "extJonType",
+    "behavior",
+    "offsetX",
+    "offsetY",
+    "width",
+    "height"
+  ],
+  "setDamageSpriteEx": [
+    "damageCellType",
+    "name"
+  ],
+  "riscGainAddPercent": [
+    "ratePercent",
+    "flags"
+  ],
+  "stylishRecipeTextAdd": [
+    "recipeText"
+  ],
+  "enableStand": [
+    "enabled"
+  ],
+  "enableCrouch": [
+    "enabled"
+  ],
+  "enableWalkForward": [
+    "enabled"
+  ],
+  "enableForwardDash": [
+    "enabled"
+  ],
+  "enableForwardCrouchWalk": [
+    "enabled"
+  ],
+  "enableWalkBack": [
+    "enabled"
+  ],
+  "enableBackDash": [
+    "enabled"
+  ],
+  "enableBackCrouchWalk": [
+    "enabled"
+  ],
+  "enableJump": [
+    "enabled"
+  ],
+  "enableFaultlessDefenseCancel": [
+    "enabled"
+  ],
+  "enableDoubleJump": [
+    "enabled"
+  ],
+  "enableAirForwardDash": [
+    "enabled"
+  ],
+  "enableAirBackDash": [
+    "enabled"
+  ],
+  "enableThrowTech": [
+    "enabled"
+  ],
+  "enableNormals": [
+    "enabled"
+  ],
+  "enableSpecials": [
+    "enabled"
+  ],
+  "enableStandTurn": [
+    "enabled"
+  ],
+  "enableCrouchTurn": [
+    "enabled"
+  ],
+  "enableDeath": [
+    "enabled"
+  ],
+  "enableBlock": [
+    "enabled"
+  ],
+  "enableTagAndAssist": [
+    "enableTag",
+    "enableAssist"
+  ],
+  "enableDhc": [
+    "enabled"
+  ],
+  "enableAirTurn": [
+    "enabled"
+  ],
+  "enableTag": [
+    "enabled"
+  ],
+  "enableRomanCancel": [
+    "enabled"
+  ],
+  "enableAssist": [
+    "enabled"
+  ],
+  "enableFaultlessDefense": [
+    "enabled"
+  ],
+  "enableAutoThrowTech": [
+    "enabled"
+  ],
+  "enableDemo": [
+    "enabled"
+  ],
+  "enableProximityBlock": [
+    "enabled"
+  ],
+  "enableAutoGuard": [
+    "enabled"
+  ],
+  "enableBurst": [
+    "enabled"
+  ],
+  "enableZReflect": [
+    "enabled"
+  ],
+  "enableKiCharge": [
+    "enabled"
+  ],
+  "enableAirTech": [
+    "enabled"
+  ],
+  "enableNamaFault": [
+    "enabled"
+  ],
+  "enableVanish": [
+    "enabled"
+  ],
+  "enableExRomanCancel": [
+    "enabled"
+  ],
+  "enableAll": [
+    "enabled"
+  ],
+  "forceBloomMaskOn": [
+    "enabled"
+  ],
+  "setTutorialCPULevel": [
+    "value"
+  ],
+  "checkEnemyInput": [
+    "input"
+  ],
+  "setTutorialButtonGuide": [
+    "name"
+  ],
+  "moveType": [
+    "skillCategory"
+  ],
+  "characterState": [
+    "skillStance"
+  ],
+  "registerMove": [
+    "actname"
+  ],
+  "movePriority": [
+    "priority"
+  ],
+  "addMove": [
+    "actname"
+  ],
+  "endMove": [],
+  "addMoveFlag": [
+    "condition"
+  ],
+  "disableCancelsIntoMove": [
+    "disabled"
+  ],
+  "isFollowupMove": [
+    "enabled"
+  ],
+  "moveSubType": [
+    "subCategory"
+  ],
+  "moveRewriteMode": [
+    "enabled"
+  ],
+  "hitstopCancel": [
+    "enabled"
+  ],
+  "removeMoveFlag": [
+    "condition"
+  ],
+  "noJumpCancelCancel": [
+    "enabled"
+  ],
+  "forceDisableFlag": [
+    "flags"
+  ],
+  "moveInput": [
+    "input"
+  ],
+  "moveAlias": [
+    "actname"
+  ],
+  "moveRequestActionFlag": [
+    "flags"
+  ],
+  "moveSubroutineGroupPriority": [
+    "groupPriority",
+    "subPriority"
+  ],
+  "moveCallSubroutine": [
+    "func"
+  ],
+  "moveNotSame": [
+    "enabled"
+  ],
+  "moveInputDirectionRight": [
+    "enabled"
+  ],
+  "maxChainIntoSelf": [
+    "value"
+  ],
+  "moveEnemyHPRate": [
+    "percent"
+  ],
+  "moveConditionCheckSubroutine": [
+    "func"
+  ],
+  "inputDirectionBaseObject": [
+    "object"
+  ],
+  "moveKeepAirDash": [
+    "enabled"
+  ],
+  "moveShareChain": [],
+  "moveHitOrBlockstunCondition": [
+    "skillDG"
+  ],
+  "deleteInputs": [],
+  "airDashFinish": [
+    "enabled"
+  ],
+  "minimumHeightRequirement": [
+    "scaleFactor"
+  ],
+  "stylishMove": [
+    "enabled"
+  ],
+  "stylishDataCopy": [
+    "src"
+  ],
+  "beginStylishComboSlot": [
+    "name",
+    "src"
+  ],
+  "moveEnemyXNear": [
+    "distance"
+  ],
+  "stylishComboSlot": [
+    "value"
+  ],
+  "stylishComboSlotClearAll": [],
+  "oneButtonStylish": [
+    "enabled"
+  ],
+  "stylishInitOneButton": [
+    "src"
+  ],
+  "stylishInitComboSlot": [],
+  "moveEnemyYRange": [
+    "minY",
+    "maxY"
+  ],
+  "stylishBeginCancel": [
+    "enabled"
+  ],
+  "usableByCPU": [
+    "enabled"
+  ],
+  "usableByPlayer": [
+    "enabled"
+  ],
+  "moveRecipe": [
+    "stateName"
+  ],
+  "moveRecipeStopType": [
+    "recipeStopType",
+    "timeoutFrames"
+  ],
+  "moveRecipeEKey": [
+    "inputMask",
+    "holdFrames"
+  ],
+  "moveRecipeEMove": [
+    "name"
+  ],
+  "moveRecipeEWait": [
+    "recipeWaitType",
+    "maxWaitFrames"
+  ],
+  "moveMissionOnly": [
+    "enabled"
+  ],
+  "moveLeverMoveJumpSeal": [
+    "enabled"
+  ],
+  "moveMissionOnlyEx": [
+    "enabled"
+  ],
+  "moveRecipeStopTypeEx": [
+    "recipeFinishType",
+    "recipeStopType",
+    "timeoutFrames"
+  ],
+  "cpuEstimateAttackBox": [
+    "minX",
+    "minY",
+    "maxX",
+    "maxY"
+  ],
+  "moveEstChusenMorePercent": [
+    "percent"
+  ],
+  "cpuEstimatePoint": [
+    "value"
+  ],
+  "cpuEstimateLevelLimit": [
+    "value"
+  ],
+  "cpuEstimateInterval": [
+    "value"
+  ],
+  "cpuEstimateStrengthLimit": [
+    "value"
+  ],
+  "cpuEstimateTagGuard": [],
+  "cpuEstimateTagCombo": [],
+  "cpuEstimateTagPunish": [],
+  "cpuEstimateTagXNearPunish": [],
+  "cpuEstimateTagXFarPunish": [],
+  "cpuEstimateTagXMidPunish": [],
+  "cpuEstimateTagKiten": [],
+  "cpuIsOverhead": [],
+  "cpuIsLow": [],
+  "cpuIsThrow": [],
+  "cpuIsTaiku": [],
+  "cpuUsesResource": [],
+  "cpuBigDamage": [],
+  "cpuEstimateTagKugurare": [],
+  "cpuEstimateTagKuguri": [],
+  "cpuEstimateTagTobare": [],
+  "cpuEstimateTagTobi": [],
+  "cpuEstimateTagInvuln": [],
+  "cpuEstimateTagProjectileInvuln": [],
+  "cpuEstimateTagProjectile": [],
+  "cpuEstimateTagSukidarake": [],
+  "cpuEstimateTagKunage": [],
+  "cpuEstimateTagGamenhashi": [],
+  "cpuEstimateTagFromDash": [],
+  "cpuEstimateTagNoCombo": [],
+  "cpuEstimateTagNoAirCombo": [],
+  "cpuEstimateMomBoss": [],
+  "cpuDoNotEstimate": [],
+  "cpuBonusRecipe": [],
+  "cpuBerserkRecipe": [],
+  "cpuTagOnHighEstimateOnly": [],
+  "cpuEstimateTagNamepu": [],
+  "skillEstimateTagMemberChangeRequest": [
+    "value"
+  ],
+  "skillHighEstimation": [
+    "skillName"
+  ],
+  "skillLowEstimation": [
+    "skillName"
+  ],
+  "addMoveForceDisableFlagQuick": [
+    "flag"
+  ],
+  "addMoveForceDisableFlag": [
+    "flag"
+  ],
+  "deleteMoveForceDisableFlag": [
+    "flag"
+  ],
+  "addWhiffCancelOption": [
+    "actname"
+  ],
+  "addGatlingOption": [
+    "actname"
+  ],
+  "addPunchAutoCombo": [
+    "actname"
+  ],
+  "addPunchWhiffAutoCombo": [
+    "actname"
+  ],
+  "addKickAutoCombo": [
+    "actname"
+  ],
+  "addKickWhiffAutoCombo": [
+    "actname"
+  ],
+  "addSlashAutoCombo": [
+    "actname"
+  ],
+  "addSlashWhiffAutoCombo": [
+    "actname"
+  ],
+  "enableOverdriveCancel": [
+    "enabled"
+  ],
+  "enableOverdriveCancelPD": [
+    "enabled"
+  ],
+  "resetRedRCTime": [],
+  "whiffCancelNext": [
+    "enabled"
+  ],
+  "frcWindow": [
+    "windowFrames"
+  ],
+  "enableWhiffCancel": [
+    "enabled"
+  ],
+  "enableGatlings": [
+    "enabled"
+  ],
+  "enableJumpCancel": [
+    "enabled"
+  ],
+  "enableSpecialCancel": [
+    "enabled"
+  ],
+  "addPdChain": [
+    "actname"
+  ],
+  "jumpCancelPD": [
+    "enabled"
+  ],
+  "specialCancelPD": [
+    "enabled"
+  ],
+  "removeWhiffCancelOption": [
+    "actname"
+  ],
+  "removeGatlingOption": [
+    "actname"
+  ],
+  "removePDChain": [
+    "actname"
+  ],
+  "enableDashCancel": [
+    "enabled"
+  ],
+  "dashCancelPD": [
+    "enabled"
+  ],
+  "whiffCancelOptionBufferTime": [
+    "actname",
+    "buffer"
+  ],
+  "resetEasyInputP": [],
+  "resetEasyInputK": [],
+  "resetEasyInputS": [],
+  "resetEasyInputHS": [],
+  "resetEasyInputD": [],
+  "playerActionInitializeByCategory": [
+    "skillCategory",
+    "skillStance"
+  ],
+  "initializeForResult": [],
+  "initializeForEntry": [],
+  "bufferSpecialInput": [
+    "buffer"
+  ],
+  "bufferOverdriveInput": [
+    "buffer"
+  ],
+  "initializeThrowExe": [
+    "skillCategory",
+    "skillStance"
+  ],
+  "addPunchAutoComboPD": [
+    "actname"
+  ],
+  "addKickAutoComboPD": [
+    "actname"
+  ],
+  "addSlashAutoComboPD": [
+    "actname"
+  ],
+  "removePunchAutoCombo": [
+    "actname"
+  ],
+  "removeKickAutoCombo": [
+    "actname"
+  ],
+  "removeSlashAutoCombo": [
+    "actname"
+  ],
+  "enableVanishCancel": [
+    "enabled"
+  ],
+  "enableVanishCancelPD": [
+    "enabled"
+  ],
+  "enableDhcCancel": [
+    "enabled"
+  ],
+  "enableDhcCancelPD": [
+    "enabled"
+  ],
+  "disableCancelBurstOnly": [
+    "disabled"
+  ],
+  "enableAirForwardDashCancel": [
+    "enabled"
+  ],
+  "resetInputCommand": [],
+  "senkoInputNormal": [
+    "buffer"
+  ],
+  "enableInvalidCombo": [
+    "enabled"
+  ],
+  "enableAirBackwardDashCancel": [
+    "enabled"
+  ],
+  "linkExBlendOnSprite": [
+    "index"
+  ],
+  "exBlend": [],
+  "mouthPause": [
+    "pausedType",
+    "paused"
+  ],
+  "spriteBlendNext": [
+    "endValType",
+    "endVal",
+    "maxFrameType",
+    "maxFrame",
+    "intervalFrameType",
+    "intervalFrame",
+    "accTypeType",
+    "accType"
+  ],
+  "spriteBlend": [
+    "spriteName",
+    "blendRateType",
+    "blendRate"
+  ],
+  "face": [
+    "faceIndex",
+    "blendFrame",
+    "blendInterval",
+    "blendAcc"
+  ],
+  "resetFace": [],
+  "hair": [
+    "hairIndex",
+    "blendFrame",
+    "blendInterval",
+    "blendAcc",
+    "option"
+  ],
+  "playHair": [
+    "hairAnimIndex",
+    "blendFrame",
+    "blendInterval",
+    "blendAcc",
+    "option"
+  ],
+  "hairReset": [],
+  "clearCommonActionControl": [],
+  "displayMesh": [
+    "mesh",
+    "visible"
+  ],
+  "mouth": [
+    "motionPart0",
+    "motionPart1",
+    "motionPart2",
+    "motionPart3",
+    "motionPart4",
+    "motionPart5",
+    "motionPart6",
+    "motionPart7"
+  ],
+  "mouthStop": [],
+  "cutSceneFaceId": [
+    "value"
+  ],
+  "cutSceneFaceBegin": [],
+  "demoEndYoinTime": [
+    "durationFrames"
+  ],
+  "demoEnd": [],
+  "setCrouch": [
+    "enabled"
+  ],
+  "winAction": [],
+  "mouthTable": [
+    "characterPrefix",
+    "tablePart0",
+    "tablePart1",
+    "tablePart2",
+    "tablePart3"
+  ],
+  "vsCharaMouthTable": [],
+  "addVsCharaMouthTableIndex": [],
+  "faceBrow": [
+    "faceIndex",
+    "blendFrame",
+    "blendInterval",
+    "blendAcc"
+  ],
+  "faceEye": [
+    "faceIndex",
+    "blendFrame",
+    "blendInterval",
+    "blendAcc"
+  ],
+  "faceMouth": [
+    "faceIndex",
+    "blendFrame",
+    "blendInterval",
+    "blendAcc"
+  ],
+  "faceBrowReset": [],
+  "faceEyeReset": [],
+  "faceMouthReset": [],
+  "linkBone": [
+    "enabled"
+  ],
+  "exPos": [],
+  "exRot": [],
+  "outlineScale": [
+    "scaleFactor"
+  ],
+  "exScale": [
+    "index",
+    "xType",
+    "x",
+    "yType",
+    "y",
+    "zType",
+    "z"
+  ],
+  "resetOverwriteLinkBoneMesh": [
+    "name"
+  ],
+  "resetOverwriteLinkBoneOnActionChange": [
+    "enabled"
+  ],
+  "resetBoneControlOnActionChange": [
+    "enabled"
+  ],
+  "animBPParam": [
+    "slotIndexType",
+    "slotIndex",
+    "targetValType",
+    "targetVal",
+    "blendFrameType",
+    "blendFrame",
+    "blendIntervalType",
+    "blendInterval",
+    "blendAccType",
+    "blendAcc"
+  ],
+  "outlineScaleEx": [
+    "scaleType",
+    "scale",
+    "frameType",
+    "frame",
+    "intervalType",
+    "interval",
+    "accType",
+    "acc"
+  ],
+  "setDepth": [
+    "posZ"
+  ],
+  "addDepth": [
+    "posZType",
+    "posZ"
+  ],
+  "pushDepth": [],
+  "popDepth": [],
+  "randomAddDepth": [
+    "min",
+    "max"
+  ],
+  "setDepthSpeed": [
+    "speedType",
+    "speed"
+  ],
+  "addDepthSpeed": [
+    "speedType",
+    "speed"
+  ],
+  "pushDepthSpeed": [],
+  "popDepthSpeed": [],
+  "depthSpeedPercent": [
+    "speed"
+  ],
+  "randomAddDepthSpeed": [
+    "min",
+    "max"
+  ],
+  "setDepthAcceleration": [
+    "acceleration"
+  ],
+  "addDepthAcceleration": [
+    "acceleration"
+  ],
+  "pushDepthAcceleration": [],
+  "popDepthAcceleration": [],
+  "depthAccelerationPercent": [
+    "percent"
+  ],
+  "randomAddDepthAcceleration": [
+    "min",
+    "max"
+  ],
+  "homingJump": [
+    "offsetX",
+    "offsetY",
+    "offsetZ",
+    "maxSpeedX",
+    "speedY",
+    "gravity",
+    "count"
+  ],
+  "homingJumpTarget": [
+    "homingTarget",
+    "offsetX",
+    "offsetY",
+    "offsetZ",
+    "maxSpeedX",
+    "speedY",
+    "gravity",
+    "count"
+  ],
+  "resetHomingJumpCount": [],
+  "initSuperDash": [],
+  "setSuperDashBrake": [
+    "value"
+  ],
+  "handLeft": [
+    "faceindex",
+    "blendframe",
+    "blendinterval",
+    "blendacc"
+  ],
+  "handRight": [],
+  "resetHandLeft": [],
+  "resetHandRight": [],
+  "resetDashEasyInput": [],
+  "cameraTargetSelf": [
+    "enabled"
+  ],
+  "fastCamera": [
+    "enabled"
+  ],
+  "noCameraCeiling": [
+    "enabled"
+  ],
+  "noCameraWall": [
+    "enabled"
+  ],
+  "infiniteCameraControl": [
+    "enabled"
+  ],
+  "cameraForInstantKill": [
+    "enabled",
+    "mode"
+  ],
+  "cameraWinnerControlStop": [
+    "enabled"
+  ],
+  "cameraTargetEnemy": [
+    "enabled"
+  ],
+  "wallBreakDamageNoKill": [
+    "object"
+  ],
+  "estimateWallBreakDamage": [
+    "targetObject",
+    "damage",
+    "minimumDamagePercent"
+  ],
+  "wallBreakDamage": [
+    "object"
+  ],
+  "hpDamage": [
+    "object",
+    "damage",
+    "defence"
+  ],
+  "recoverBlueHealth": [
+    "valType",
+    "val"
+  ],
+  "addHealthSenzu": [
+    "healAmountType",
+    "healAmount"
+  ],
+  "addHitPointByRateForMOMTabemono": [
+    "object",
+    "percentType",
+    "percent"
+  ],
+  "modifyHPByRate": [
+    "percentType",
+    "percent"
+  ],
+  "modifyHP": [
+    "hpAmount"
+  ],
+  "modifyHPNoDeath": [
+    "hpAmount"
+  ],
+  "linkModelTime": [
+    "durationFrames"
+  ],
+  "setColorByPaletteIndex": [
+    "paletteIndex"
+  ],
+  "ignoreTurnAction": [
+    "ignored"
+  ],
+  "moveToCenterOffset": [
+    "valueType",
+    "value"
+  ],
+  "sendSignal": [
+    "object",
+    "interrupt"
+  ],
+  "colorParent": [
+    "object"
+  ],
+  "linearColor": [],
+  "ignoreFinishStop": [
+    "ignored"
+  ],
+  "pushScreenOffsetBack": [
+    "value"
+  ],
+  "sendSignalToAction": [
+    "actname",
+    "interrupt"
+  ],
+  "sendSignalToOldestAction": [
+    "actname",
+    "interrupt"
+  ],
+  "restoreDoubleJump": [],
+  "addDoubleJumpCount": [
+    "count"
+  ],
+  "restoreAirDash": [],
+  "addAirDashCount": [
+    "count"
+  ],
+  "landingStiffTime": [
+    "landingFrames",
+    "onlyIfGreater"
+  ],
+  "debugLogForScript": [
+    "logMessage",
+    "param1Type",
+    "param1Value"
+  ],
+  "superArmorBySGCollision": [
+    "enabled"
+  ],
+  "enableSuperArmor": [
+    "enabled"
+  ],
+  "superArmorTime": [
+    "durationFrames"
+  ],
+  "superArmorThrow": [
+    "enabled"
+  ],
+  "superArmorType": [
+    "superArmorType"
+  ],
+  "superArmorHP": [
+    "hpAmount"
+  ],
+  "superArmorBurst": [
+    "enabled"
+  ],
+  "superArmorMid": [
+    "enabled"
+  ],
+  "superArmorOverhead": [
+    "enabled"
+  ],
+  "superArmorLow": [
+    "enabled"
+  ],
+  "superArmorGuardImpossible": [
+    "enabled"
+  ],
+  "superArmorHitstop": [
+    "self",
+    "enemy"
+  ],
+  "superArmorSGCollisionShippaiIgnore": [
+    "enabled"
+  ],
+  "superArmorNagenuke": [
+    "enabled"
+  ],
+  "superArmorAirUnblockable": [
+    "enabled"
+  ],
+  "superArmorDamagePercent": [
+    "percent"
+  ],
+  "superArmorObjectAttack": [
+    "enabled"
+  ],
+  "superArmorHontaiAttack": [
+    "enabled"
+  ],
+  "superArmorFire": [
+    "enabled"
+  ],
+  "superArmorForReflect": [
+    "enabled"
+  ],
+  "superArmorProjectileLevel0": [
+    "enabled"
+  ],
+  "superArmorOverdrive": [
+    "enabled"
+  ],
+  "superArmorRecoverDamageRate": [
+    "enabled"
+  ],
+  "superArmorBlitzBreak": [
+    "enabled"
+  ],
+  "superArmorAttackLevel": [
+    "attackLevel"
+  ],
+  "superArmorJibaku": [
+    "enabled"
+  ],
+  "superArmorHeadAttribute": [
+    "enabled"
+  ],
+  "invulnKezuri": [
+    "enabled"
+  ],
+  "superArmorArmorBreak": [
+    "enabled"
+  ],
+  "exArmorShotLevelM1": [
+    "enabled"
+  ],
+  "resetExGauge": [
+    "exGageId"
+  ],
+  "exGaugeValue": [
+    "exGaugeId",
+    "gaugeValue"
+  ],
+  "exGaugeMaxValue": [
+    "exGaugeId",
+    "maxValue"
+  ],
+  "exGaugeSplitNum": [
+    "exGaugeId",
+    "segmentCount"
+  ],
+  "exGaugeMaxColor": [
+    "exGaugeId",
+    "maxColorRGB"
+  ],
+  "exGaugeZeroToNoDisp": [
+    "exGageId",
+    "enabled"
+  ],
+  "exGaugeDigit": [
+    "exGageId",
+    "enabled"
+  ],
+  "exGaugeIcon": [
+    "exGaugeId",
+    "iconId"
+  ],
+  "exGaugeColor": [
+    "exGaugeId",
+    "colorRGB"
+  ],
+  "exGaugeDisplay": [
+    "exGageId",
+    "enabled"
+  ],
+  "exGaugeMaxToNoDisplay": [
+    "exGageId",
+    "enabled"
+  ],
+  "exGaugeFlashEveryTime": [
+    "exGageId",
+    "enabled"
+  ],
+  "exGaugeFlag": [
+    "exGageId",
+    "set",
+    "flag"
+  ],
+  "floorCollision": [
+    "enabled"
+  ],
+  "resetOutPower": [],
+  "objectRenderStage": [
+    "enabled"
+  ],
+  "skeletonPaletteEffectOnNoStopIdling": [],
+  "clashCancel": [
+    "enabled"
+  ],
+  "demoEndOnVoiceEnd": [
+    "enabled"
+  ],
+  "maxHealth": [
+    "hpAmount"
+  ],
+  "setHP": [
+    "hpAmount"
+  ],
+  "playerDirection": [],
+  "setBGType": [
+    "value"
+  ],
+  "actionKeepBG": [
+    "enabled"
+  ],
+  "landingHeight": [
+    "scaleFactor"
+  ],
+  "attackOff": [],
+  "instantInitializeForProjectile": [
+    "enabledType",
+    "enabled"
+  ],
+  "sendSignalEx": [
+    "targetObject",
+    "signalId",
+    "signalParam"
+  ],
+  "callPrivateFunction": [
+    "funcName",
+    "privArg0Type",
+    "privArg0",
+    "privArg1Type",
+    "privArg1",
+    "privArg2Type",
+    "privArg2",
+    "privArg3Type",
+    "privArg3"
+  ],
+  "dashKeepInputTime": [
+    "durationFrames"
+  ],
+  "setPositionXByScreenPercentage": [
+    "percent"
+  ],
+  "setPositionYByScreenPercentage": [
+    "percent"
+  ],
+  "demoEndOnMouthEnd": [
+    "enabled"
+  ],
+  "actionKeepAngle": [
+    "enabled"
+  ],
+  "checkDamagedProjectileLevel": [],
+  "setSubObject": [
+    "value"
+  ],
+  "setSubObjectSelfZLine": [
+    "value"
+  ],
+  "wallBreakSceneEnd": [],
+  "checkWallBreakOrigin": [],
+  "requestAddPosNoLinkAllObject": [
+    "xType",
+    "x",
+    "yType",
+    "y",
+    "zType",
+    "z"
+  ],
+  "requestAddPosNoLinkAllParticle": [
+    "xType",
+    "x",
+    "yType",
+    "y",
+    "zType",
+    "z"
+  ],
+  "requestForceWallBreak": [
+    "wsbDir"
+  ],
+  "requestAddAngleNoLinkAllObject": [
+    "xType",
+    "x",
+    "yType",
+    "y",
+    "zType",
+    "z"
+  ],
+  "requestAddAngleNoLinkAllParticle": [
+    "xType",
+    "x",
+    "yType",
+    "y",
+    "zType",
+    "z"
+  ],
+  "requestForceWallBreakDust": [
+    "wsbDir",
+    "enabled"
+  ],
+  "forceHitSignal": [
+    "enabled"
+  ],
+  "linkParticleWithArg2": [
+    "name"
+  ],
+  "setAngleByDirection": [
+    "angle"
+  ],
+  "forceShadowOn": [
+    "enabled"
+  ],
+  "preventMovement": [
+    "enabled"
+  ],
+  "preventGuard": [
+    "enabled"
+  ],
+  "controlDirectionReverse": [],
+  "controlDirectionVersusTarget": [],
+  "controlDirectionLeft": [],
+  "controlDirectionRight": [],
+  "negativeForBackDash": [],
+  "slowField": [
+    "enabled"
+  ],
+  "stopHitSignal": [
+    "enabled"
+  ],
+  "pushbackReturnObject": [
+    "enabled"
+  ],
+  "setMoveCheckBit": [
+    "bitGroup",
+    "bitMask",
+    "enabled"
+  ],
+  "colorIsAddColor": [
+    "enabled"
+  ],
+  "checkStageName": [
+    "name"
+  ],
+  "pauseTimer": [
+    "enabled"
+  ],
+  "hideUI": [
+    "enabled"
+  ],
+  "turnLimitByInitialize": [
+    "enabled"
+  ],
+  "ignorePushback": [
+    "ignored"
+  ],
+  "pushboxHeightLow": [
+    "scaleFactor"
+  ],
+  "pauseLinkedParticle": [
+    "enabled"
+  ],
+  "hitBeckReturnIgnoreAll": [
+    "enabled"
+  ],
+  "setLightAlpha": [
+    "alpha"
+  ],
+  "addLightAlpha": [
+    "alpha"
+  ],
+  "lightAlphaPercent": [
+    "percent"
+  ],
+  "setLightAlphaSpeed": [
+    "speed"
+  ],
+  "addLightAlphaSpeed": [
+    "speed"
+  ],
+  "addLightAlphaSpeedPercent": [
+    "speed"
+  ],
+  "setLightRedColor": [
+    "red"
+  ],
+  "addLightRedColor": [
+    "red"
+  ],
+  "addLightRedColorSpeedPercent": [
+    "speed"
+  ],
+  "setLightRedColorSpeed": [
+    "speed"
+  ],
+  "addLightRedColorSpeed": [
+    "speed"
+  ],
+  "addLightRedColorSpeedPercent2": [
+    "speed"
+  ],
+  "setLightGreenColor": [
+    "green"
+  ],
+  "addLightGreenColor": [
+    "green"
+  ],
+  "addLightGreenColorSpeedPercent": [
+    "speed"
+  ],
+  "setLightGreenColorSpeed": [
+    "speed"
+  ],
+  "addLightGreenColorSpeed": [
+    "speed"
+  ],
+  "addLightGreenColorSpeedPercent2": [
+    "speed"
+  ],
+  "setLightBlueColor": [
+    "blue"
+  ],
+  "addLightBlueColor": [
+    "blue"
+  ],
+  "addLightBlueColorSpeedPercent": [
+    "speed"
+  ],
+  "setLightBlueColorSpeed": [
+    "speed"
+  ],
+  "addLightBlueColorSpeed": [
+    "speed"
+  ],
+  "addLightBlueColorSpeedPercent2": [
+    "speed"
+  ],
+  "setDestLightColor": [
+    "color",
+    "frameCount"
+  ],
+  "setLightColor": [
+    "color"
+  ],
+  "setDestLightColorEx": [
+    "color",
+    "frameCount",
+    "loopCount"
+  ],
+  "resetLightColorLoopCount": [],
+  "lightColorIgnoreStop": [
+    "enabled"
+  ],
+  "setLightColorByPaletteIndex": [
+    "idx"
+  ],
+  "setDestLightColorRGB": [
+    "r",
+    "g",
+    "b",
+    "frameCount"
+  ],
+  "setLightColorRGB": [
+    "r",
+    "g",
+    "b"
+  ],
+  "setDestLightColorRGBEx": [
+    "r",
+    "g",
+    "b",
+    "frameCount",
+    "loopCount"
+  ],
+  "exOutlineOn": [
+    "enabled",
+    "time"
+  ],
+  "setDestColorExRGBA": [
+    "r",
+    "g",
+    "b",
+    "a",
+    "frameCount",
+    "loopCount"
+  ],
+  "setDestColorEx": [
+    "color",
+    "frameCount",
+    "loopCount"
+  ],
+  "resetMultColorLoop": [],
+  "multColorIgnoreStop": [
+    "enabled"
+  ],
+  "pointLightTest": [],
+  "backgroundClashEventDoneFromName": [
+    "name"
+  ],
+  "checkBackgroundClashEventDone": [
+    "name"
+  ],
+  "backgroundClashEventDone": [],
+  "homingClear": [],
+  "keepEnemyStunCountMin": [
+    "count"
+  ],
+  "multiObjectAttackStop": [
+    "enabled"
+  ],
+  "YukkiriSpeed": [
+    "x",
+    "y",
+    "per"
+  ],
+  "homing": [
+    "type",
+    "object",
+    "pos",
+    "offsetXType",
+    "offsetX",
+    "offsetYType",
+    "offsetY",
+    "paramAType",
+    "paramA",
+    "paramBType",
+    "paramB"
+  ],
+  "checkLastStateName": [
+    "actname"
+  ],
+  "checkLastAttackHitStateName": [
+    "object",
+    "actname"
+  ],
+  "instantKillResource": [],
+  "checkCurrentStateName": [
+    "object",
+    "actname"
+  ],
+  "checkDisplayedMesh": [
+    "object",
+    "name"
+  ],
+  "resetAura": [
+    "value"
+  ],
+  "moveToPosType": [
+    "object",
+    "pos"
+  ],
+  "moveToPosTypeToPosType": [
+    "pos1",
+    "object",
+    "pos2"
+  ],
+  "addNamerakaMoveX": [
+    "value"
+  ],
+  "setNamerakaMoveX": [
+    "value"
+  ],
+  "sendSignalName": [
+    "object",
+    "name",
+    "param2"
+  ],
+  "checkSignalName": [
+    "name"
+  ],
+  "instantKillBgmRequest": [
+    "enabled"
+  ],
+  "linkPawn": [
+    "name"
+  ],
+  "playAnimation": [
+    "name",
+    "speed"
+  ],
+  "setAnimationLoop": [
+    "enabled"
+  ],
+  "stepAnimation": [],
+  "stepAnimation2": [
+    "value"
+  ],
+  "setAnimationFrame": [
+    "frameIndex"
+  ],
+  "reverseDisplay": [
+    "enabled"
+  ],
+  "setMeshDirMode": [
+    "value"
+  ],
+  "playCameraAnimation": [
+    "name",
+    "object",
+    "blendInFrame",
+    "blendOutFrame"
+  ],
+  "stepAnimationMode": [
+    "enabled"
+  ],
+  "linkParticleStopSpawn": [
+    "enabled"
+  ],
+  "displayModel": [
+    "enabled"
+  ],
+  "resetLocalTime": [
+    "durationFrames"
+  ],
+  "beginMeshSet": [
+    "name"
+  ],
+  "addToMeshSet": [
+    "name"
+  ],
+  "endMeshSet": [],
+  "swapMeshSet": [
+    "name"
+  ],
+  "clearMeshSet": [],
+  "setSavedMeshSetName": [],
+  "switchMeshSet": [],
+  "setDefaultMeshSet": [
+    "name"
+  ],
+  "resetDefaultMeshSet": [],
+  "changeDefaultMeshSet": [],
+  "changeMaterialSet": [
+    "name"
+  ],
+  "resetMaterialSet": [],
+  "startLip": [
+    "frame",
+    "param1"
+  ],
+  "startLipEx": [
+    "lipSlot",
+    "speed",
+    "blendFrames",
+    "option"
+  ],
+  "stopLip": [],
+  "startEyeBlink": [
+    "value"
+  ],
+  "startEyeBlinkEx": [
+    "blinkInterval",
+    "closeFrames",
+    "option"
+  ],
+  "stopEyeBlink": [],
+  "presetCameraMotion": [
+    "name"
+  ],
+  "cameraMotion": [
+    "posX",
+    "posY",
+    "posZ",
+    "targetX",
+    "targetY",
+    "targetZ",
+    "roll",
+    "inFrames",
+    "stayFrames",
+    "outFrames",
+    "relativeFlag"
+  ],
+  "cameraShake": [
+    "shakeCurveName",
+    "durationFrames",
+    "amplitude",
+    "frequency",
+    "decay"
+  ],
+  "stopCameraShake": [],
+  "cameraMotionEx": [
+    "object",
+    "baseOffsetXType",
+    "baseOffsetX",
+    "baseOffsetYType",
+    "baseOffsetY",
+    "baseOffsetZType",
+    "baseOffsetZ",
+    "baseRotPitchType",
+    "baseRotPitch",
+    "baseRotYawType",
+    "baseRotYaw",
+    "baseRotRollType",
+    "baseRotRoll",
+    "fov",
+    "inFrameType",
+    "inFrame",
+    "stayFrameType",
+    "stayFrame",
+    "outFrameType",
+    "outFrame",
+    "freezeFrame",
+    "inCurve",
+    "outCurve"
+  ],
+  "targetCamera": [
+    "baseObject",
+    "lookAtObject",
+    "baseOffsetXType",
+    "baseOffsetX",
+    "baseOffsetZType",
+    "baseOffsetZ",
+    "baseOffsetYType",
+    "baseOffsetY",
+    "lookAtOffsetXType",
+    "lookAtOffsetX",
+    "lookAtOffsetZType",
+    "lookAtOffsetZ",
+    "lookAtOffsetYType",
+    "lookAtOffsetY",
+    "distance",
+    "lookPosPercent",
+    "fov",
+    "inFrameType",
+    "inFrame",
+    "stayFrameType",
+    "stayFrame",
+    "outFrameType",
+    "outFrame",
+    "freezeFrame",
+    "inCurve",
+    "outCurve"
+  ],
+  "targetCameraWorldPos": [
+    "lookAtObject",
+    "baseOffsetX",
+    "baseOffsetZ",
+    "baseOffsetY",
+    "lookAtOffsetX",
+    "lookAtOffsetZ",
+    "lookAtOffsetY",
+    "distance",
+    "lookPosPercent",
+    "fov",
+    "inFrame",
+    "stayFrame",
+    "outFrame",
+    "freezeFrame",
+    "inCurve",
+    "outCurve"
+  ],
+  "linkCommonPawn": [],
+  "diffusionFilterToLevel": [
+    "value"
+  ],
+  "openMouth": [
+    "time"
+  ],
+  "closeMouth": [],
+  "overrideLightDirection": [
+    "param0",
+    "param1"
+  ],
+  "resetLightDirection": [],
+  "stopMoveCamera": [
+    "outFrame"
+  ],
+  "playCameraAnimeWorldPos": [
+    "animeName",
+    "posX",
+    "posY",
+    "posZ",
+    "blendFrames",
+    "playRate"
+  ],
+  "requestInstantKillBGM": [],
+  "autoResetAnimeMode": [
+    "enabled"
+  ],
+  "depthDarken": [
+    "posZ"
+  ],
+  "linkMatchResultCamera": [
+    "enabled"
+  ],
+  "setMatchResultPos": [
+    "posX",
+    "posY",
+    "posZ",
+    "rotPitch",
+    "rotYaw",
+    "rotRoll"
+  ],
+  "fadeOutStart": [
+    "time",
+    "speed"
+  ],
+  "fadeInStart": [
+    "speed"
+  ],
+  "resetCamera": [],
+  "setPosXBetweenObject": [
+    "object1",
+    "object2"
+  ],
+  "setPosYBetweenObject": [
+    "object1",
+    "object2"
+  ],
+  "pushScreenOffset": [
+    "offsetX",
+    "offsetY",
+    "offsetZ",
+    "durationFrames"
+  ],
+  "resetPushScreenOffset": [],
+  "stopAnimeLoop": [],
+  "enableMatchWinSecondAction": [
+    "enabled"
+  ],
+  "endMatchWinSecondAction": [],
+  "setMatchWinFadeOutTime": [
+    "durationFrames"
+  ],
+  "stopCameraAnime": [
+    "enabled"
+  ],
+  "lockScreenPosition": [
+    "enabled"
+  ],
+  "changeMouth": [
+    "name"
+  ],
+  "bgmRequest": [
+    "name"
+  ],
+  "changeMainBGM": [
+    "name",
+    "enabled"
+  ],
+  "sceneAddColor": [
+    "r",
+    "g",
+    "b"
+  ],
+  "sceneMulColor": [
+    "r",
+    "g",
+    "b"
+  ],
+  "sceneLightColor": [
+    "r",
+    "g",
+    "b"
+  ],
+  "sceneAmbientColor": [
+    "r",
+    "g",
+    "b"
+  ],
+  "diffusionFilterToSaturation": [
+    "value"
+  ],
+  "haiku": [
+    "value"
+  ],
+  "haikuEnd": [],
+  "changeSoundMode": [
+    "name"
+  ],
+  "diffusionFilterToForce": [
+    "value"
+  ],
+  "finishCameraInit": [],
+  "finishCameraRequest": [
+    "name"
+  ],
+  "enableUpdateSceneTexture": [
+    "enabled"
+  ],
+  "resetSceneColor": [],
+  "glareDisp": [
+    "glareNum",
+    "display"
+  ],
+  "glareColor": [
+    "glareNum",
+    "r",
+    "g",
+    "b"
+  ],
+  "resetGlareColor": [
+    "glareNum"
+  ],
+  "glareAlpha": [
+    "glareNum",
+    "alpha"
+  ],
+  "glareAlphaTo": [
+    "glareNum",
+    "from",
+    "to",
+    "time"
+  ],
+  "glareSize": [
+    "glareNum",
+    "SizeType",
+    "Size"
+  ],
+  "glarePos": [
+    "glareNum",
+    "posType",
+    "pos"
+  ],
+  "blurStart": [
+    "intensity",
+    "centerX",
+    "centerY",
+    "radius",
+    "inFrames",
+    "stayFrames",
+    "outFrames",
+    "mode"
+  ],
+  "blurEnd": [
+    "value"
+  ],
+  "contrastEffect": [
+    "contrast",
+    "saturation",
+    "brightness",
+    "durationFrames"
+  ],
+  "updateOrthoBlend": [
+    "enabled"
+  ],
+  "addWindPower": [],
+  "addWindPowerOffset": [],
+  "pauseCamera": [
+    "stayFrame",
+    "outFrame",
+    "otherRequest"
+  ],
+  "eventMessage": [
+    "message",
+    "eventChara"
+  ],
+  "eventSetAction": [
+    "actname",
+    "eventChara"
+  ],
+  "eventEndSignal": [],
+  "createExChara": [
+    "actname",
+    "chara",
+    "pos",
+    "eventChara"
+  ],
+  "eventMovie": [
+    "name"
+  ],
+  "eventFadeOut": [
+    "time"
+  ],
+  "eventFadeIn": [
+    "time"
+  ],
+  "eventDispString": [],
+  "eventFillScreen": [
+    "red",
+    "green",
+    "blue"
+  ],
+  "eventBGMVolume": [
+    "param0",
+    "param1"
+  ],
+  "eventOrthoBlend": [
+    "value"
+  ],
+  "eventMessageDelay": [],
+  "eventLastMonitor": [],
+  "eventDramaMatParam": [
+    "paramIndex",
+    "value",
+    "durationFrames"
+  ],
+  "eventBgmRequest": [
+    "name",
+    "time"
+  ],
+  "eventControlObject": [
+    "eventChara"
+  ],
+  "eventLoadFileWait": [],
+  "eventLoadFile": [
+    "name"
+  ],
+  "eventStopLip": [],
+  "linkCommonPawnEffect": [
+    "name"
+  ],
+  "materialSetOnPlayAnimation": [
+    "name"
+  ],
+  "modifyBurstGauge": [
+    "burstDelta"
+  ],
+  "johnnyTreasureEff": [],
+  "destroyGauge": [
+    "display",
+    "width",
+    "offsetX",
+    "offsetY"
+  ],
+  "modifyBurstGaugeScaled": [
+    "scaleFactor"
+  ],
+  "resultWinPosition": [
+    "winPos"
+  ],
+  "burstOverdriveUIEff": [
+    "enabled"
+  ],
+  "burstShake": [],
+  "getCamera": [
+    "enabled"
+  ],
+  "setSaturation": [
+    "begin",
+    "dest",
+    "time"
+  ],
+  "landingAutoEffect": [
+    "enabled"
+  ],
+  "landingAutoAction": [
+    "enabled"
+  ],
+  "landingAutoSpeedReset": [
+    "enabled"
+  ],
+  "enableFarSlash": [
+    "enabled"
+  ],
+  "autoInputDirectionSearch": [
+    "enabled"
+  ],
+  "attackEndDelay": [],
+  "clearInertia": [],
+  "floorEffect": [
+    "floorEffectType",
+    "pos"
+  ],
+  "crashSfx": [
+    "crashEffectType",
+    "pos"
+  ],
+  "shoesSfx": [
+    "shoesEffectType",
+    "pos"
+  ],
+  "shoesSfxEx": [
+    "shoesEffectType",
+    "charShoesType",
+    "pos"
+  ],
+  "resetOtherSpeed": [],
+  "ignoreSpeedTime": [
+    "ignored"
+  ],
+  "ignoreSpeed": [
+    "ignored"
+  ],
+  "invulnForAegisField": [
+    "enabled"
+  ],
+  "setStrikeInvulnerable": [
+    "enabled"
+  ],
+  "setThrowInvulnerable": [
+    "enabled"
+  ],
+  "throwInvulnerableForTime": [
+    "durationFrames"
+  ],
+  "strikeInvulnerableForTime": [
+    "durationFrames"
+  ],
+  "invulnForce": [
+    "enabled"
+  ],
+  "zLine": [
+    "zline",
+    "level"
+  ],
+  "addTension": [
+    "tensionDelta"
+  ],
+  "maxHit": [
+    "value"
+  ],
+  "nandemoCancelTime": [
+    "durationFrames"
+  ],
+  "exPointFReset": [
+    "pos",
+    "x",
+    "y"
+  ],
+  "exPointFRandAdd": [
+    "minXType",
+    "minX",
+    "maxXType",
+    "maxX",
+    "minYType",
+    "minY",
+    "maxYType",
+    "maxY"
+  ],
+  "exPointFAdd": [
+    "xType",
+    "x",
+    "yType",
+    "y"
+  ],
+  "exPointFResetObject": [
+    "object",
+    "pos",
+    "x",
+    "y"
+  ],
+  "animNameExchange": [
+    "from",
+    "to"
+  ],
+  "animNameExchangeClear": [],
+  "randomAdd": [
+    "varType",
+    "var",
+    "minType",
+    "min",
+    "maxType",
+    "max"
+  ],
+  "randomAddDirection": [
+    "varType",
+    "var",
+    "minType",
+    "min",
+    "maxType",
+    "max"
+  ],
+  "setRandom": [
+    "var",
+    "min",
+    "max"
+  ],
+  "autoAirTurn": [
+    "enabled"
+  ],
+  "landingAutoKeepInertia": [
+    "enabled"
+  ],
+  "venomBall": [
+    "ballParam0",
+    "ballParam1",
+    "ballParam2",
+    "ballParam3",
+    "ballParam4"
+  ],
+  "venomBallFlag": [
+    "value"
+  ],
+  "setSpeedByCPCRaw": [
+    "cosRad",
+    "sinRad"
+  ],
+  "requestDestroy": [
+    "object"
+  ],
+  "destroyAssari": [
+    "enabled"
+  ],
+  "initializeDestroy": [],
+  "numberOfHits": [
+    "maxHitCount"
+  ],
+  "destroyOnEnemyDamage": [
+    "enabled"
+  ],
+  "destroyOnEnemyGuard": [
+    "enabled"
+  ],
+  "destroyOnHit": [
+    "enabled"
+  ],
+  "destroyOnClash": [
+    "enabled"
+  ],
+  "destroyOnPlayerStateChange": [
+    "enabled"
+  ],
+  "destroyOnPlayerEnemy": [
+    "enabled"
+  ],
+  "destroyOnPlayerGuard": [
+    "enabled"
+  ],
+  "destroyOnSelfInstantKill": [
+    "enabled"
+  ],
+  "destroyOnEnemyInstantKill": [
+    "enabled"
+  ],
+  "destroyOnDamageCollision": [
+    "enabled"
+  ],
+  "destroyTenmetsuTimer": [
+    "durationFramesType",
+    "durationFrames"
+  ],
+  "destroyAiuchi": [
+    "enabled"
+  ],
+  "destroyOnDamageOnly": [
+    "enabled"
+  ],
+  "destroyAssariEx": [
+    "enabled"
+  ],
+  "hide": [
+    "hideType",
+    "enabled"
+  ],
+  "velocityXPercentEachFrame": [
+    "percent"
+  ],
+  "velocityYPercentEachFrame": [
+    "percent"
+  ],
+  "fadeOut": [
+    "enabled"
+  ],
+  "clearLandingStiffTime": [],
+  "timeSlow": [
+    "durationFrames"
+  ],
+  "enableRomanCancelMove": [
+    "enabled"
+  ],
+  "romanCancelEndTime": [
+    "durationFrames"
+  ],
+  "romanCancelEndTimeByAttack": [
+    "durationFrames"
+  ],
+  "romanCancelInit": [],
+  "setHighPriorityObj": [
+    "enabled"
+  ],
+  "slowdownEndOnHit": [
+    "enabled"
+  ],
+  "slowdownProration": [
+    "enabled"
+  ],
+  "addSlowdown": [
+    "value"
+  ],
+  "disableWall": [
+    "disabled"
+  ],
+  "jimaku": [
+    "text",
+    "param1"
+  ],
+  "hideAllButSelf": [
+    "enabled"
+  ],
+  "entryAction": [
+    "stateName",
+    "subName",
+    "priority"
+  ],
+  "autoYSpeed66PerByHit": [
+    "enabled"
+  ],
+  "tensionAddByLongHair": [],
+  "hitStopTime": [],
+  "counterHitUkeru": [
+    "enabled"
+  ],
+  "moveToPosTypeToPosTypeEx": [
+    "object1",
+    "pos1",
+    "object2",
+    "pos2"
+  ],
+  "suikomiRange": [
+    "param0",
+    "param1"
+  ],
+  "suikomi": [
+    "rangeX",
+    "rangeY",
+    "pullStrength"
+  ],
+  "oilRange": [
+    "rangeDistance"
+  ],
+  "ignoreHiddenByDisplayOnlySelf": [
+    "object",
+    "ignored"
+  ],
+  "groundFrozen": [
+    "enabled"
+  ],
+  "IgnoreGroundFrozenMove": [
+    "ignored"
+  ],
+  "suikomare": [
+    "value"
+  ],
+  "suikomareYRate": [
+    "percent"
+  ],
+  "suikomareLandRate": [
+    "percent"
+  ],
+  "suikomareIsReFloating": [
+    "enabled"
+  ],
+  "damageTransferToPlayer": [
+    "enabled",
+    "identifier"
+  ],
+  "collisionDisplayTenmetsu": [
+    "enabled"
+  ],
+  "collisionDisplay": [
+    "enabled"
+  ],
+  "onSpriteChange": [
+    "name"
+  ],
+  "tempShoesType": [
+    "shoesType"
+  ],
+  "checkFloorAttribute": [
+    "param0Type",
+    "positionAnchor",
+    "pos"
+  ],
+  "createArgInit": [],
+  "createArgNoAssert": [
+    "valueType",
+    "value"
+  ],
+  "createArgDelayStart": [
+    "valueType",
+    "value"
+  ],
+  "createArgPointLightSide": [
+    "object"
+  ],
+  "createArgScale": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "createArgScaleMult": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "createArgAngle": [
+    "angleType",
+    "angle"
+  ],
+  "createArgAnglePlus": [
+    "angleType",
+    "angle"
+  ],
+  "createArgDirection": [
+    "dir"
+  ],
+  "createArgFromSocket": [
+    "socket",
+    "withRot",
+    "owner"
+  ],
+  "sendValuesToObject": [
+    "hikitsugi0Type",
+    "hikitsugi0",
+    "hikitsugi1Type",
+    "hikitsugi1"
+  ],
+  "createArgLightColor": [
+    "valueType",
+    "value"
+  ],
+  "createArgColor": [
+    "valueType",
+    "value"
+  ],
+  "createArgTransPriority": [
+    "priority"
+  ],
+  "createArgAngleY": [
+    "angleType",
+    "angle"
+  ],
+  "createArgScaleX": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "createArgScaleMultX": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "createArgScaleY": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "createArgScaleMultY": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "createArgScaleZ": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "createArgScaleMultZ": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "createArgLinkMaterialParticle": [
+    "enabled"
+  ],
+  "createArgParticleUnusedMatInstance": [
+    "enabled"
+  ],
+  "noGuardEffect": [
+    "enabled"
+  ],
+  "keepAirDamageActionUpper": [
+    "enabled"
+  ],
+  "addTensionValAtMoveBBS": [
+    "cmnAction"
+  ],
+  "setHitstop": [
+    "durationFrames"
+  ],
+  "checkInputExDirection": [
+    "input",
+    "param1Type",
+    "param1"
+  ],
+  "scaleForLink": [
+    "scaleFactor"
+  ],
+  "scaleForLinkX": [
+    "scaleFactor"
+  ],
+  "scaleForLinkY": [
+    "scaleFactor"
+  ],
+  "scaleForLinkZ": [
+    "scaleFactor"
+  ],
+  "scaleForLinkIndependent": [
+    "scaleFactor"
+  ],
+  "translucencyPriorityForMesh": [
+    "param0",
+    "mesh"
+  ],
+  "setCmnMaterialParam": [
+    "paramSlot",
+    "value",
+    "durationFrames"
+  ],
+  "spriteDarkArea": [],
+  "spriteDarkAreaW": [],
+  "spriteDarkAreaRange": [
+    "meshName",
+    "boneName",
+    "presetName",
+    "offsetX",
+    "offsetY",
+    "offsetZ",
+    "halfWidth",
+    "halfHeight",
+    "halfDepth",
+    "falloff",
+    "darkness",
+    "flags"
+  ],
+  "spriteDarkAreaRange2": [
+    "meshName",
+    "boneName",
+    "presetName",
+    "offsetX",
+    "offsetY",
+    "offsetZ",
+    "halfWidth",
+    "halfHeight",
+    "halfDepth",
+    "falloff",
+    "darkness",
+    "flags"
+  ],
+  "uiMessage": [
+    "cockpitInfo"
+  ],
+  "attackTarget": [
+    "cockpitInfo"
+  ],
+  "inertiaAccel": [
+    "enabled"
+  ],
+  "wallTouchTime": [],
+  "ignoreSlowdown": [
+    "ignored"
+  ],
+  "spriteTimeAdd": [
+    "durationFrames"
+  ],
+  "addThrowInvulnTime": [
+    "durationFrames"
+  ],
+  "addStrikeInvulnTime": [
+    "durationFrames"
+  ],
+  "forceCameraMove": [
+    "enabled"
+  ],
+  "meshSetNameExchange": [
+    "from",
+    "to"
+  ],
+  "meshSetClearNameExchange": [],
+  "spriteByDamage": [
+    "dmgCell"
+  ],
+  "doNotBeginCancel": [
+    "enabled"
+  ],
+  "screenAdditionalWidth": [
+    "width"
+  ],
+  "meshSetSpriteTable": [
+    "name",
+    "index"
+  ],
+  "groundShake": [
+    "shakeDir",
+    "shakeLevel"
+  ],
+  "groundShakeEvent": [],
+  "spriteForNotFound": [
+    "name"
+  ],
+  "nozekoriEnchou": [
+    "stunType",
+    "stunValue",
+    "extraFrames"
+  ],
+  "addTensionBalance": [
+    "tensionDeltaType",
+    "tensionDelta"
+  ],
+  "addTensionUnscaled": [
+    "scaleFactorType",
+    "scaleFactor"
+  ],
+  "damageToAir": [
+    "enabled"
+  ],
+  "ribbonVolatileCountIncrementForScript": [
+    "object",
+    "ribbon"
+  ],
+  "romanCancelFurimuki": [
+    "enabled"
+  ],
+  "calcDistanceEx": [
+    "distanceType",
+    "object1",
+    "pos1",
+    "object2",
+    "pos2"
+  ],
+  "requestSpecialMoveUI": [
+    "specialMoveUIType"
+  ],
+  "forcePositiveBonus": [
+    "enabled"
+  ],
+  "spriteByDamageEx": [
+    "dmgCellName"
+  ],
+  "setGameSpeed": [
+    "endGameSpeedType",
+    "endGameSpeed",
+    "inFrameType",
+    "inFrame",
+    "stayFrameType",
+    "stayFrame",
+    "outFrameType",
+    "outFrame",
+    "inCurve",
+    "outCurve",
+    "requestApplyParticle"
+  ],
+  "setMeshChangeCurrent": [],
+  "cameraShakeEX": [
+    "shakeCurveName",
+    "durationFrames",
+    "amplitude",
+    "frequency",
+    "decay",
+    "boneName"
+  ],
+  "momItemLevelSolve": [],
+  "momItemStatusExe": [
+    "value"
+  ],
+  "hideByCutscene": [
+    "enabled"
+  ],
+  "jimakuTop": [
+    "enabled"
+  ],
+  "addMOMMedal": [
+    "param0",
+    "param1"
+  ],
+  "forcePoison": [
+    "object",
+    "timeType",
+    "time",
+    "damageType",
+    "damage"
+  ],
+  "damageToRedFlash": [
+    "enabled"
+  ],
+  "damageToWhiteFlash": [
+    "enabled"
+  ],
+  "dontUseSelfAttackCollision": [
+    "enabled"
+  ],
+  "floatTargetForCpu": [
+    "enabled"
+  ],
+  "missionFail": [
+    "name"
+  ],
+  "naguriNagurareru": [
+    "enabled"
+  ],
+  "naguriNaguru": [
+    "interrupt"
+  ],
+  "missionMissName": [
+    "name"
+  ],
+  "disableThrow": [
+    "disabled"
+  ],
+  "missionKeyStart": [
+    "value"
+  ],
+  "negativeNoAddByGamenhashi": [
+    "enabled"
+  ],
+  "bufferInputReset": [
+    "enabled"
+  ],
+  "checkIfMoveExists": [
+    "skillName"
+  ],
+  "disableCrouch": [
+    "disabled"
+  ],
+  "checkCurrentStateEntryName": [
+    "skillName"
+  ],
+  "dokiDokiStopHassei": [
+    "value"
+  ],
+  "dokiDokiStopDamage": [
+    "damage"
+  ],
+  "checkStateEntryNameCopyFrom": [
+    "skillName"
+  ],
+  "disableGuard": [
+    "disabled"
+  ],
+  "ghost": [
+    "enabled"
+  ],
+  "servantA": [
+    "enabled"
+  ],
+  "servantB": [
+    "enabled"
+  ],
+  "servantC": [
+    "enabled"
+  ],
+  "checkEnemyRangeIn": [
+    "min",
+    "max"
+  ],
+  "yogoreru": [],
+  "spriteNoStop": [
+    "name",
+    "time"
+  ],
+  "zanGuardHunou": [
+    "enabled"
+  ],
+  "activateBackGuard": [],
+  "disableAirThrow": [],
+  "checkLastDamageActionNameAndAirStun": [
+    "object",
+    "actname"
+  ],
+  "setMatchResultOffset": [],
+  "naguruAttackRangeCheck": [
+    "enabled"
+  ],
+  "nextHitActionNAme": [
+    "object",
+    "actname"
+  ],
+  "missionSealAll": [
+    "enabled"
+  ],
+  "missionSealFDash": [
+    "enabled"
+  ],
+  "missionSealGuard": [
+    "enabled"
+  ],
+  "missionSealCrouch": [
+    "enabled"
+  ],
+  "missionSealJump": [
+    "enabled"
+  ],
+  "missionSealAttack": [
+    "enabled"
+  ],
+  "missionMiss": [],
+  "missionEnemyCpuStop": [
+    "enabled"
+  ],
+  "missionForceStandGuard": [
+    "enabled"
+  ],
+  "missionForceCrouchGuard": [
+    "enabled"
+  ],
+  "missionCheckAttackName": [
+    "object",
+    "actname"
+  ],
+  "nearSlashObject": [
+    "enabled"
+  ],
+  "hitBackObject": [
+    "enabled"
+  ],
+  "redRomanCancelObject": [
+    "enabled"
+  ],
+  "redRomanCancelTime": [
+    "durationFrames"
+  ],
+  "guardEffectObject": [
+    "enabled"
+  ],
+  "objectSortPriority": [
+    "priority"
+  ],
+  "resetPushbackSpeed": [],
+  "applyHitstopForObject": [],
+  "missionAdvice": [],
+  "tensionBalanceFix": [
+    "enabled"
+  ],
+  "voiceDoNotDeadVoice": [
+    "enabled"
+  ],
+  "tutorialCameraMode": [
+    "enabled"
+  ],
+  "hitBackDontReset": [
+    "enabled"
+  ],
+  "missionPopUp": [],
+  "missionForceJump": [
+    "enabled"
+  ],
+  "sfxSetBeginArg": [
+    "name",
+    "unused"
+  ],
+  "sfxSetBegin": [
+    "name"
+  ],
+  "sfxSetEnd": [],
+  "displayFadeOutStart": [
+    "color",
+    "fadeAdd"
+  ],
+  "displayFadeInStart": [
+    "fadeAdd"
+  ],
+  "effectForZReflectNiku": [],
+  "setDrawFlagBattleHud": [
+    "enabled",
+    "enabled2"
+  ],
+  "setForceDrawPlayerOutIcon": [
+    "enabled"
+  ],
+  "battleStats": [
+    "name",
+    "param1Type",
+    "param1"
+  ],
+  "ignoreOil": [
+    "ignored"
+  ],
+  "clearHitStopTimeBySousai": [],
+  "superArmorStrikeForAegisField": [
+    "enabled"
+  ],
+  "forceEnableBlueRomanCancel": [
+    "enabled"
+  ],
+  "to3BuffDebuffStatus": [],
+  "to3BuffDebuffDispel": [
+    "object"
+  ],
+  "to3SkillDispel": [],
+  "attatchParticle": [
+    "slotIndex",
+    "particleName",
+    "socketName",
+    "offsetX",
+    "offsetY",
+    "offsetZ"
+  ],
+  "detatchParticle": [],
+  "selfLinkBone": [
+    "mesh",
+    "socket1",
+    "socket2"
+  ],
+  "resetSelfLinkBone": [],
+  "linkBPEffect": [
+    "name"
+  ],
+  "BPEffectParam": [
+    "param0",
+    "param1",
+    "param2",
+    "param3"
+  ],
+  "jumpCancelBufferInputTime": [
+    "durationFrames"
+  ],
+  "addInGameCashReserveByBBS": [
+    "param0",
+    "param1"
+  ],
+  "miss": [],
+  "good": [],
+  "initializeForTagEnterActionBase": [
+    "value"
+  ],
+  "initializeForTagEnterAction": [],
+  "initializeForTagAttackAction": [],
+  "initializeForAttackAttackAction": [],
+  "requestTagMember": [
+    "memberSlot",
+    "tagType",
+    "flags"
+  ],
+  "setCooldownTime": [
+    "durationFrames"
+  ],
+  "forceEffect": [
+    "param0",
+    "param1"
+  ],
+  "forceEffectMove": [
+    "param0",
+    "param1"
+  ],
+  "forceEffectRate": [
+    "param0",
+    "param1"
+  ],
+  "requestAssist": [
+    "value"
+  ],
+  "requestAssistUltimate": [
+    "value"
+  ],
+  "initializeVanish": [],
+  "skillFinishToDownLoop": [
+    "enabled"
+  ],
+  "bodyChange": [],
+  "operationCopyValueFromParent": [],
+  "operationCopyValueFromPlayer": [],
+  "moveCameraLinear": [
+    "posX",
+    "posY",
+    "posZ",
+    "targetX",
+    "targetY",
+    "targetZ",
+    "roll",
+    "inFrames",
+    "stayFrames",
+    "outFrames",
+    "relativeFlag"
+  ],
+  "requestAssistCutIn": [],
+  "setDisplayPlayerOutIcon": [
+    "enabled"
+  ],
+  "linkModelSelfTeam": [
+    "name",
+    "anime"
+  ],
+  "linkModelEnemyTeam": [
+    "name",
+    "anime"
+  ],
+  "linkPawnTeamMember": [],
+  "entrySubMemberPosition": [],
+  "displaySubMemberforEntry": [
+    "subMember"
+  ],
+  "ifTrueInObject": [
+    "targetObject",
+    "condition"
+  ],
+  "ifNotInObject": [
+    "targetObject",
+    "condition"
+  ],
+  "ifOperationInObject": [
+    "operation",
+    "targetObject",
+    "leftOperand",
+    "rightOperand"
+  ],
+  "deadAndCalm": [
+    "on"
+  ],
+  "roundStartBgTransition": [
+    "param0",
+    "param1"
+  ],
+  "dramaticSetBegin": [
+    "value"
+  ],
+  "dramaticSetEnd": [],
+  "dramaticActionSelf": [
+    "identifier"
+  ],
+  "dramaticActionEnemy": [
+    "identifier"
+  ],
+  "dramaticActionRoundStart": [
+    "identifier"
+  ],
+  "dramaticCondition": [],
+  "dramaticSetClear": [],
+  "dispDramaticFinish": [],
+  "startHudTutorial": [],
+  "initCharaNameFromCharaID": [],
+  "ifCharaID": [
+    "name"
+  ],
+  "initCharaNameForVoice": [
+    "name"
+  ],
+  "setVoiceCharaNameFromCharaID": [],
+  "setOverdriveMoveOffset": [
+    "value"
+  ],
+  "requestOverdriveBattleLive": [
+    "value"
+  ],
+  "playAnimFaceIndex": [
+    "value"
+  ],
+  "ignoreHideAllButSelf": [
+    "bIgnore"
+  ],
+  "zLineNearScale": [
+    "Scale"
+  ],
+  "zLineNearMultiplierReset": [],
+  "boneControlIgnoreObjectStop": [
+    "bIgnore"
+  ],
+  "bonePosition": [
+    "boneName",
+    "x",
+    "y",
+    "z",
+    "frames",
+    "interval",
+    "interp",
+    "delay"
+  ],
+  "boneRotation": [
+    "boneName",
+    "pitch",
+    "yaw",
+    "roll",
+    "frames",
+    "interval",
+    "interp",
+    "delay"
+  ],
+  "ignoreZLine": [
+    "bIgnore"
+  ],
+  "spriteSlowParam": [
+    "bActive",
+    "interval",
+    "frame1",
+    "blend1",
+    "frame2",
+    "blend2"
+  ],
+  "spriteSlowDefaultParam": [
+    "bActive",
+    "interval",
+    "frame1",
+    "blend1",
+    "frame2",
+    "blend2"
+  ],
+  "moveCameraStart": [],
+  "moveCameraBasePosObject": [
+    "BasePosObjectType"
+  ],
+  "moveCameraTargetPosObject": [
+    "TargetPosObjectType"
+  ],
+  "moveCameraPosX": [
+    "PosXType",
+    "PosX",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraPosY": [
+    "PosYType",
+    "PosY",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraPosZ": [
+    "PosZType",
+    "PosZ",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraRotPitch": [
+    "PitchType",
+    "Pitch",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraRotYaw": [
+    "YawType",
+    "Yaw",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraRotRoll": [
+    "RollType",
+    "Roll",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraBasePosOffsetX": [
+    "StartOffsetXType",
+    "StartOffsetX",
+    "EndOffsetXType",
+    "EndOffsetX",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraBasePosOffsetY": [
+    "StartOffsetYType",
+    "StartOffsetY",
+    "EndOffsetYType",
+    "EndOffsetY",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraBasePosOffsetZ": [
+    "StartOffsetZType",
+    "StartOffsetZ",
+    "EndOffsetZType",
+    "EndOffsetZ",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetPosOffsetX": [
+    "StartOffsetXType",
+    "StartOffsetX",
+    "EndOffsetXType",
+    "EndOffsetX",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetPosOffsetY": [
+    "StartOffsetYType",
+    "StartOffsetY",
+    "EndOffsetYType",
+    "EndOffsetY",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetPosOffsetZ": [
+    "StartOffsetZType",
+    "StartOffsetZ",
+    "EndOffsetZType",
+    "EndOffsetZ",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetDistance": [
+    "StartDistanceType",
+    "StartDistance",
+    "EndDistanceType",
+    "EndDistance",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetPercent": [
+    "StartPercentType",
+    "StartPercent",
+    "EndPercentType",
+    "EndPercent",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraFOV": [
+    "FOVType",
+    "FOV",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetRotRatePitch": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetRotRateYaw": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetRotRateRoll": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraPos": [
+    "PosXType",
+    "PosX",
+    "PosYType",
+    "PosY",
+    "PosZType",
+    "PosZ",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraRot": [
+    "PitchType",
+    "Pitch",
+    "YawType",
+    "Yaw",
+    "RollType",
+    "Roll",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraBasePosOffset": [
+    "OffsetXType",
+    "OffsetX",
+    "OffsetYType",
+    "OffsetY",
+    "OffsetZType",
+    "OffsetZ",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetPosOffset": [
+    "OffsetXType",
+    "OffsetX",
+    "OffsetYType",
+    "OffsetY",
+    "OffsetZType",
+    "OffsetZ",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetRotRate": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraReset": [],
+  "moveCameraTargetPosRateX": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetPosRateY": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetPosRateZ": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTargetPosRate": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "boneScale": [
+    "boneName",
+    "scaleX",
+    "scaleY",
+    "scaleZ",
+    "frames",
+    "interval",
+    "interp",
+    "delay"
+  ],
+  "cinesco": [
+    "bDispOn"
+  ],
+  "moveCameraTargetCameraOn": [
+    "Target"
+  ],
+  "moveCameraTargetCameraOff": [],
+  "moveCameraTargetCameraOnBlend": [
+    "Target",
+    "InFrame",
+    "InterpIn"
+  ],
+  "moveCameraTargetCameraOffBlend": [
+    "InFrame",
+    "InterpIn"
+  ],
+  "moveCameraStop": [
+    "OutFrame",
+    "InterpOut"
+  ],
+  "moveCameraTargetRotRoll": [
+    "StartType",
+    "Start",
+    "EndType",
+    "End",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraAnime": [
+    "name",
+    "InFrame",
+    "OutFrame",
+    "bLockBaseLocation",
+    "bSyncParamAnimeInOut"
+  ],
+  "moveCameraAnimePosRate": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraAnimeRotRate": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraAnimeFOVRate": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "centerScreenPosition": [
+    "OffsetXType",
+    "OffsetX",
+    "OffsetYType",
+    "OffsetY"
+  ],
+  "moveCameraSpline": [
+    "name",
+    "StartPosType",
+    "StartPos",
+    "EndPosType",
+    "EndPos",
+    "InFrameType",
+    "InFrame",
+    "Interp"
+  ],
+  "moveCameraSplinePosRate": [
+    "StartRateType",
+    "StartRate",
+    "EndRateType",
+    "EndRate",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraTrackUp": [
+    "StartDistanceType",
+    "StartDistance",
+    "EndDistanceType",
+    "EndDistance",
+    "InFrameType",
+    "InFrame",
+    "StayFrameType",
+    "StayFrame",
+    "OutFrameType",
+    "OutFrame",
+    "InterpIn",
+    "InterpOut"
+  ],
+  "moveCameraOrthoCurve": [
+    "CurveName",
+    "InFrameType",
+    "InFrame",
+    "InterpIn"
+  ],
+  "materialValDefault": [
+    "mATERIALPARAM",
+    "param1"
+  ],
+  "pauseCommonMaterialParam": [
+    "mATERIALPARAM",
+    "bFlag"
+  ],
+  "materialValResetOnActionChange": [
+    "mATERIALPARAM",
+    "bFlag"
+  ],
+  "setStatusIcon": [
+    "icon",
+    "bFlag"
+  ],
+  "displayWithoutMove": [
+    "bFlag",
+    "rate"
+  ],
+  "overwriteLinkBone": [
+    "linkMeshName",
+    "linkBoneName",
+    "parentMeshName",
+    "parentBoneName"
+  ],
+  "resetOverwriteLinkBone": [],
+  "lockMesh": [
+    "meshName",
+    "socketMeshName",
+    "socketName"
+  ],
+  "unlockMesh": [],
+  "attachPawn": [
+    "playerMeshName",
+    "socketName"
+  ],
+  "detatchPawnFromSocket": [],
+  "particleSlowdown": [
+    "frame",
+    "rate"
+  ],
+  "colorAreaBlend": [
+    "blend",
+    "frame"
+  ],
+  "postProcessEffect": [
+    "name",
+    "on",
+    "frame"
+  ],
+  "sceneLightDir": [
+    "dir"
+  ],
+  "spriteSlowParamFinishStop": [
+    "bActive",
+    "interval",
+    "frame1",
+    "blend1",
+    "frame2",
+    "blend2"
+  ],
+  "cameraLightDirectionBlend": [
+    "blend",
+    "frame"
+  ],
+  "slowMoveRate": [
+    "rateType",
+    "rate"
+  ],
+  "statsSkillCheck": [
+    "param0",
+    "name"
+  ],
+  "statsActionName": [
+    "name"
+  ]
+}

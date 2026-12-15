@@ -1294,5 +1294,11 @@
   },
   "PlaceHolder": {
     "id": 433
+  },
+  "ERendaChain": {
+    "id": 435
+  },
+  "IsAttackCollision": {
+    "id": 438
   }
 }

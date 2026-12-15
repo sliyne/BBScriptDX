@@ -7,6 +7,7 @@ target/
 
 # Packaged extension output
 *.vsix
+*.zip
 
 # Package inspection output
 vsix-inspection/
